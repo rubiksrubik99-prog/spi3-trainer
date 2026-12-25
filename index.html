@@ -1,0 +1,2968 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="SPI3非言語">
+<meta name="theme-color" content="#1b365d">
+<link rel="apple-touch-icon" sizes="180x180" href="data:image/png;base64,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">
+<link rel="icon" type="image/png" href="data:image/png;base64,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">
+<title>SPI3-G 非言語 反復演習トレーナー</title>
+<style>
+  :root {
+    --bg: #f4f6f9;
+    --surface: #ffffff;
+    --surface-subtle: #f8fafc;
+    --navy: #1b365d;
+    --navy-dark: #132744;
+    --navy-light: #2b4f82;
+    --navy-tint: #edf2f8;
+    --text: #1e293b;
+    --text-sub: #475569;
+    --text-muted: #64748b;
+    --border: #d8e0ea;
+    --border-strong: #b8c5d6;
+    --ok: #0f766e;
+    --ok-bg: #ecfdf5;
+    --ok-border: #99f6e4;
+    --ng: #be123c;
+    --ng-bg: #fff1f2;
+    --ng-border: #fecdd3;
+    --warn: #b45309;
+    --warn-bg: #fffbeb;
+    --warn-border: #fde68a;
+    --radius: 10px;
+    --radius-sm: 6px;
+    --shadow: 0 2px 8px rgba(15, 23, 42, 0.06);
+    --shadow-lg: 0 10px 28px rgba(15, 23, 42, 0.14);
+    --font-sans: -apple-system, BlinkMacSystemFont, "Hiragino Kaku Gothic ProN", "Hiragino Sans", "Yu Gothic", "Meiryo", sans-serif;
+    --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  }
+
+  * { box-sizing: border-box; }
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: var(--font-sans);
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  /* Header */
+  .app-header {
+    background: var(--navy);
+    color: #fff;
+    position: sticky;
+    top: 0;
+    z-index: 40;
+    padding-top: env(safe-area-inset-top);
+    box-shadow: 0 2px 6px rgba(15, 23, 42, 0.15);
+  }
+  .header-inner {
+    max-width: 1120px;
+    margin: 0 auto;
+    padding: 0 16px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    min-height: 58px;
+    gap: 12px;
+    flex-wrap: wrap;
+  }
+  .brand {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 8px 0;
+  }
+  .brand-logo {
+    width: 32px;
+    height: 32px;
+    border-radius: 7px;
+    background: rgba(255, 255, 255, 0.15);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 800;
+    font-size: 14px;
+    letter-spacing: 0.02em;
+    flex-shrink: 0;
+  }
+  .brand-title {
+    font-size: 16px;
+    font-weight: 700;
+    letter-spacing: 0.02em;
+    line-height: 1.2;
+  }
+  .brand-sub {
+    font-size: 11px;
+    color: rgba(255, 255, 255, 0.78);
+    display: block;
+    font-weight: 400;
+  }
+  .nav-tabs {
+    display: flex;
+    gap: 4px;
+  }
+  .nav-btn {
+    background: transparent;
+    border: none;
+    color: rgba(255, 255, 255, 0.82);
+    font-family: inherit;
+    font-size: 13.5px;
+    font-weight: 600;
+    padding: 8px 14px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background 0.15s, color 0.15s;
+    white-space: nowrap;
+  }
+  .nav-btn:hover {
+    background: rgba(255, 255, 255, 0.12);
+    color: #fff;
+  }
+  .nav-btn.active {
+    background: #fff;
+    color: var(--navy);
+  }
+
+  /* Main Container */
+  .container {
+    max-width: 1120px;
+    margin: 0 auto;
+    padding: 20px 16px max(48px, env(safe-area-inset-bottom));
+  }
+  .view { display: none; }
+  .view.active { display: block; }
+
+  /* Cards & Common */
+  .card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+    padding: 20px;
+    margin-bottom: 18px;
+  }
+  .card-title {
+    margin: 0 0 12px;
+    font-size: 16px;
+    font-weight: 700;
+    color: var(--navy);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    flex-wrap: wrap;
+  }
+  .section-desc {
+    margin: 0 0 16px;
+    font-size: 13.5px;
+    color: var(--text-sub);
+  }
+
+  /* Badges */
+  .badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    font-size: 12px;
+    font-weight: 600;
+    padding: 2px 9px;
+    border-radius: 999px;
+    line-height: 1.5;
+    white-space: nowrap;
+  }
+  .badge-navy { background: var(--navy-tint); color: var(--navy); border: 1px solid #cbd9ec; }
+  .badge-std { background: #f1f5f9; color: #334155; border: 1px solid #cbd5e1; }
+  .badge-adv { background: #eef2ff; color: #3730a3; border: 1px solid #c7d2fe; }
+  .badge-ok { background: var(--ok-bg); color: var(--ok); border: 1px solid var(--ok-border); }
+  .badge-ng { background: var(--ng-bg); color: var(--ng); border: 1px solid var(--ng-border); }
+  .badge-warn { background: var(--warn-bg); color: var(--warn); border: 1px solid var(--warn-border); }
+
+  /* Buttons */
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: 600;
+    padding: 9px 18px;
+    border-radius: var(--radius-sm);
+    border: 1px solid transparent;
+    cursor: pointer;
+    transition: background 0.15s, border-color 0.15s, color 0.15s, opacity 0.15s;
+    min-height: 40px;
+  }
+  .btn:disabled { opacity: 0.48; cursor: not-allowed; }
+  .btn-primary { background: var(--navy); color: #fff; }
+  .btn-primary:hover:not(:disabled) { background: var(--navy-dark); }
+  .btn-secondary { background: #fff; color: var(--navy); border-color: var(--border-strong); }
+  .btn-secondary:hover:not(:disabled) { background: var(--navy-tint); }
+  .btn-danger { background: #fff; color: var(--ng); border-color: var(--ng-border); }
+  .btn-danger:hover:not(:disabled) { background: var(--ng-bg); }
+  .btn-danger-solid { background: var(--ng); color: #fff; }
+  .btn-danger-solid:hover:not(:disabled) { background: #9f1239; }
+  .btn-warn { background: var(--warn-bg); color: var(--warn); border-color: var(--warn-border); }
+  .btn-warn:hover:not(:disabled) { background: #fef3c7; }
+  .btn-sm { font-size: 12.5px; padding: 6px 12px; min-height: 32px; }
+  .btn-lg { font-size: 15.5px; padding: 12px 28px; min-height: 46px; }
+
+  /* KPI Strip */
+  .kpi-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 12px;
+    margin-bottom: 18px;
+  }
+  .kpi-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 14px 16px;
+    box-shadow: var(--shadow);
+  }
+  .kpi-label {
+    font-size: 12px;
+    color: var(--text-muted);
+    font-weight: 600;
+    margin-bottom: 4px;
+  }
+  .kpi-value {
+    font-size: 24px;
+    font-weight: 800;
+    color: var(--navy);
+    font-variant-numeric: tabular-nums;
+    line-height: 1.2;
+  }
+  .kpi-sub {
+    font-size: 11.5px;
+    color: var(--text-muted);
+    margin-top: 4px;
+  }
+  .kpi-value.is-warn { color: var(--warn); }
+  .kpi-value.is-ng { color: var(--ng); }
+  .kpi-value.is-ok { color: var(--ok); }
+
+  /* Mode Selection Grid */
+  .mode-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px;
+    margin-bottom: 18px;
+  }
+  .mode-card {
+    background: var(--surface);
+    border: 2px solid var(--border);
+    border-radius: var(--radius);
+    padding: 16px 18px;
+    cursor: pointer;
+    transition: border-color 0.15s, background 0.15s, box-shadow 0.15s;
+    text-align: left;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    position: relative;
+  }
+  .mode-card:hover {
+    border-color: var(--navy-light);
+    background: var(--surface-subtle);
+  }
+  .mode-card.selected {
+    border-color: var(--navy);
+    background: var(--navy-tint);
+    box-shadow: 0 0 0 2px rgba(27, 54, 93, 0.12);
+  }
+  .mode-card-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+  }
+  .mode-title {
+    font-size: 15.5px;
+    font-weight: 700;
+    color: var(--navy);
+  }
+  .mode-desc {
+    font-size: 13px;
+    color: var(--text-sub);
+    margin: 0;
+  }
+  .mode-meta {
+    font-size: 12px;
+    color: var(--text-muted);
+    margin-top: 2px;
+  }
+
+  /* Start Config Panel */
+  .config-bar {
+    background: var(--surface-subtle);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-sm);
+    padding: 16px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 16px;
+  }
+  .config-fields {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+    align-items: flex-end;
+  }
+  .field-group {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+  }
+  .field-label {
+    font-size: 12.5px;
+    font-weight: 600;
+    color: var(--text-sub);
+  }
+  .input, .select, .textarea {
+    font-family: inherit;
+    font-size: 14px;
+    color: var(--text);
+    background: #fff;
+    border: 1px solid var(--border-strong);
+    border-radius: var(--radius-sm);
+    padding: 8px 11px;
+    min-height: 38px;
+  }
+  .input:focus, .select:focus, .textarea:focus {
+    outline: none;
+    border-color: var(--navy);
+    box-shadow: 0 0 0 2px rgba(27, 54, 93, 0.15);
+  }
+  .checkbox-label {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    font-size: 13.5px;
+    color: var(--text);
+    cursor: pointer;
+    min-height: 38px;
+    user-select: none;
+  }
+  .checkbox-label input {
+    width: 16px;
+    height: 16px;
+    accent-color: var(--navy);
+  }
+
+  /* Exam View */
+  .exam-topbar {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 12px 16px;
+    margin-bottom: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    flex-wrap: wrap;
+    box-shadow: var(--shadow);
+  }
+  .exam-meta {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+  }
+  .exam-timers {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    flex-wrap: wrap;
+  }
+  .timer-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 6px 12px;
+    border-radius: var(--radius-sm);
+    background: var(--navy-tint);
+    color: var(--navy);
+    font-weight: 700;
+    font-size: 14px;
+    font-variant-numeric: tabular-nums;
+    border: 1px solid #cbd9ec;
+  }
+  .timer-pill.danger {
+    background: var(--ng-bg);
+    color: var(--ng);
+    border-color: var(--ng-border);
+  }
+  .timer-pill.q-timer {
+    background: var(--surface-subtle);
+    color: var(--text-sub);
+    border-color: var(--border);
+    font-size: 13px;
+  }
+  .timer-pill.q-timer.over80 {
+    background: var(--warn-bg);
+    color: var(--warn);
+    border-color: var(--warn-border);
+  }
+
+  .exam-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 260px;
+    gap: 18px;
+    align-items: start;
+  }
+  .question-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 22px;
+    box-shadow: var(--shadow);
+  }
+  .q-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    flex-wrap: wrap;
+    padding-bottom: 12px;
+    margin-bottom: 16px;
+    border-bottom: 1px solid var(--border);
+  }
+  .q-num-title {
+    font-size: 17px;
+    font-weight: 800;
+    color: var(--navy);
+    margin-right: 6px;
+  }
+  .q-body {
+    font-size: 15.5px;
+    line-height: 1.8;
+    color: var(--text);
+    white-space: pre-line;
+    margin-bottom: 18px;
+  }
+
+  /* Data Table inside Question */
+  .data-table-wrap {
+    overflow-x: auto;
+    margin: 14px 0 18px;
+    border: 1px solid var(--border);
+    border-radius: var(--radius-sm);
+  }
+  .data-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 13.5px;
+    font-variant-numeric: tabular-nums;
+  }
+  .data-table caption {
+    caption-side: top;
+    text-align: left;
+    font-size: 12.5px;
+    font-weight: 700;
+    color: var(--navy);
+    background: var(--navy-tint);
+    padding: 7px 12px;
+    border-bottom: 1px solid var(--border);
+  }
+  .data-table th, .data-table td {
+    padding: 8px 12px;
+    border-bottom: 1px solid var(--border);
+    border-right: 1px solid var(--border);
+    text-align: right;
+  }
+  .data-table th:first-child, .data-table td:first-child {
+    text-align: left;
+    font-weight: 600;
+    background: var(--surface-subtle);
+  }
+  .data-table th {
+    background: #eef2f7;
+    color: var(--navy);
+    font-weight: 700;
+    text-align: center;
+  }
+  .data-table tr:last-child td { border-bottom: none; }
+  .data-table th:last-child, .data-table td:last-child { border-right: none; }
+
+  /* Choices */
+  .choices-list {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-bottom: 20px;
+  }
+  .choice-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    width: 100%;
+    text-align: left;
+    background: #fff;
+    border: 1.5px solid var(--border);
+    border-radius: var(--radius-sm);
+    padding: 12px 14px;
+    font-family: inherit;
+    font-size: 15px;
+    color: var(--text);
+    cursor: pointer;
+    transition: border-color 0.12s, background 0.12s;
+  }
+  .choice-item:hover {
+    border-color: var(--navy-light);
+    background: var(--surface-subtle);
+  }
+  .choice-item.selected {
+    border-color: var(--navy);
+    background: var(--navy-tint);
+    font-weight: 600;
+  }
+  .choice-key {
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    border: 1.5px solid var(--border-strong);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 13px;
+    font-weight: 700;
+    color: var(--navy);
+    background: #fff;
+    flex-shrink: 0;
+  }
+  .choice-item.selected .choice-key {
+    background: var(--navy);
+    border-color: var(--navy);
+    color: #fff;
+  }
+
+  .q-footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    flex-wrap: wrap;
+    padding-top: 14px;
+    border-top: 1px solid var(--border);
+  }
+
+  /* Navigator Sidebar */
+  .nav-panel {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 16px;
+    box-shadow: var(--shadow);
+    position: sticky;
+    top: 74px;
+  }
+  .nav-panel-title {
+    font-size: 13.5px;
+    font-weight: 700;
+    color: var(--navy);
+    margin: 0 0 10px;
+    display: flex;
+    justify-content: space-between;
+  }
+  .nav-grid {
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 6px;
+    margin-bottom: 12px;
+  }
+  .nav-cell {
+    position: relative;
+    height: 36px;
+    border-radius: 6px;
+    border: 1.5px solid var(--border-strong);
+    background: #fff;
+    color: var(--text);
+    font-family: inherit;
+    font-size: 13px;
+    font-weight: 700;
+    cursor: pointer;
+    font-variant-numeric: tabular-nums;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .nav-cell:hover { border-color: var(--navy); }
+  .nav-cell.answered {
+    background: var(--navy);
+    border-color: var(--navy);
+    color: #fff;
+  }
+  .nav-cell.flagged {
+    border-color: var(--warn);
+    box-shadow: inset 0 0 0 1px var(--warn);
+  }
+  .nav-cell.flagged::after {
+    content: "";
+    position: absolute;
+    top: 3px;
+    right: 3px;
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: #f59e0b;
+  }
+  .nav-cell.current {
+    outline: 2.5px solid #2563eb;
+    outline-offset: 1px;
+  }
+  .nav-legend {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    font-size: 11.5px;
+    color: var(--text-muted);
+    padding-top: 8px;
+    border-top: 1px solid var(--border);
+  }
+  .legend-dot {
+    display: inline-block;
+    width: 10px;
+    height: 10px;
+    border-radius: 3px;
+    margin-right: 4px;
+    vertical-align: -1px;
+  }
+
+  /* Review / Result View */
+  .filter-bar {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+    margin-bottom: 14px;
+  }
+  .filter-chip {
+    background: #fff;
+    border: 1px solid var(--border-strong);
+    color: var(--text-sub);
+    font-family: inherit;
+    font-size: 13px;
+    font-weight: 600;
+    padding: 6px 13px;
+    border-radius: 999px;
+    cursor: pointer;
+  }
+  .filter-chip.active {
+    background: var(--navy);
+    border-color: var(--navy);
+    color: #fff;
+  }
+  .review-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-left: 4px solid var(--border-strong);
+    border-radius: var(--radius);
+    padding: 18px 20px;
+    margin-bottom: 14px;
+    box-shadow: var(--shadow);
+  }
+  .review-card.is-correct { border-left-color: var(--ok); }
+  .review-card.is-wrong { border-left-color: var(--ng); }
+  .review-choices {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 8px;
+    margin: 12px 0 14px;
+  }
+  .r-choice {
+    padding: 8px 11px;
+    border-radius: var(--radius-sm);
+    border: 1px solid var(--border);
+    font-size: 13.5px;
+    background: var(--surface-subtle);
+  }
+  .r-choice.correct-ans {
+    background: var(--ok-bg);
+    border-color: var(--ok-border);
+    color: var(--ok);
+    font-weight: 700;
+  }
+  .r-choice.wrong-ans {
+    background: var(--ng-bg);
+    border-color: var(--ng-border);
+    color: var(--ng);
+    font-weight: 700;
+  }
+  .explain-box {
+    background: var(--surface-subtle);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-sm);
+    padding: 12px 14px;
+    font-size: 13.8px;
+    line-height: 1.75;
+    white-space: pre-line;
+    margin-bottom: 10px;
+  }
+  .explain-label {
+    font-size: 12px;
+    font-weight: 700;
+    color: var(--navy);
+    margin-bottom: 4px;
+    display: block;
+  }
+  .pitfall-box {
+    background: var(--warn-bg);
+    border: 1px solid var(--warn-border);
+    border-radius: var(--radius-sm);
+    padding: 10px 14px;
+    font-size: 13.2px;
+    color: #78350f;
+  }
+  .pitfall-box strong { color: var(--warn); }
+
+  /* Dashboard Tables & Charts */
+  .dash-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr);
+    gap: 18px;
+    margin-bottom: 18px;
+  }
+  .chart-box {
+    width: 100%;
+    overflow-x: auto;
+  }
+  .chart-box svg {
+    display: block;
+    width: 100%;
+    height: auto;
+  }
+  .std-table-wrap {
+    overflow-x: auto;
+  }
+  .std-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 13.5px;
+    font-variant-numeric: tabular-nums;
+  }
+  .std-table th {
+    text-align: left;
+    padding: 10px 12px;
+    background: var(--surface-subtle);
+    color: var(--navy);
+    font-weight: 700;
+    border-bottom: 2px solid var(--border);
+    white-space: nowrap;
+  }
+  .std-table td {
+    padding: 10px 12px;
+    border-bottom: 1px solid var(--border);
+    vertical-align: middle;
+  }
+  .std-table tr.clickable:hover {
+    background: var(--navy-tint);
+    cursor: pointer;
+  }
+  .std-table tr.weak-row {
+    background: #fff5f5;
+  }
+  .std-table tr.warn-row {
+    background: #fffdf0;
+  }
+  .num-col { text-align: right; white-space: nowrap; }
+
+  /* Data Management */
+  .code-sample {
+    background: #0f172a;
+    color: #e2e8f0;
+    font-family: var(--font-mono);
+    font-size: 12px;
+    line-height: 1.55;
+    padding: 14px;
+    border-radius: var(--radius-sm);
+    overflow-x: auto;
+    margin: 10px 0 14px;
+    max-height: 280px;
+  }
+  .data-actions {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    align-items: center;
+    margin-top: 10px;
+  }
+  .file-input-hidden { display: none; }
+
+  /* Empty State */
+  .empty-state {
+    text-align: center;
+    padding: 32px 16px;
+    color: var(--text-muted);
+    font-size: 14px;
+  }
+
+  /* Modal & Toast */
+  .modal-backdrop {
+    position: fixed;
+    inset: 0;
+    background: rgba(15, 23, 42, 0.5);
+    display: none;
+    align-items: center;
+    justify-content: center;
+    padding: 16px;
+    z-index: 100;
+  }
+  .modal-backdrop.open { display: flex; }
+  .modal {
+    background: #fff;
+    border-radius: var(--radius);
+    max-width: 440px;
+    width: 100%;
+    padding: 22px;
+    box-shadow: var(--shadow-lg);
+  }
+  .modal-title {
+    margin: 0 0 10px;
+    font-size: 16.5px;
+    font-weight: 700;
+    color: var(--navy);
+  }
+  .modal-body {
+    margin: 0 0 18px;
+    font-size: 14px;
+    color: var(--text-sub);
+    white-space: pre-line;
+  }
+  .modal-actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+  }
+
+  .toast {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background: var(--navy);
+    color: #fff;
+    padding: 11px 18px;
+    border-radius: var(--radius-sm);
+    font-size: 13.5px;
+    font-weight: 600;
+    box-shadow: var(--shadow-lg);
+    z-index: 120;
+    opacity: 0;
+    transform: translateY(10px);
+    pointer-events: none;
+    transition: opacity 0.2s, transform 0.2s;
+    max-width: 360px;
+  }
+  .toast.show { opacity: 1; transform: translateY(0); }
+  .toast.error { background: var(--ng); }
+  .toast.ok { background: var(--ok); }
+
+  /* Responsive */
+  @media (max-width: 900px) {
+    .exam-layout { grid-template-columns: 1fr; }
+    .nav-panel { position: static; }
+    .nav-grid { grid-template-columns: repeat(10, minmax(0, 1fr)); }
+    .dash-grid { grid-template-columns: 1fr; }
+  }
+  @media (max-width: 680px) {
+    .kpi-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .mode-grid { grid-template-columns: 1fr; }
+    .nav-grid { grid-template-columns: repeat(6, minmax(0, 1fr)); }
+    .header-inner { justify-content: center; padding: 8px 12px; }
+    .brand { width: 100%; justify-content: center; padding: 2px 0; }
+    .nav-tabs { width: 100%; justify-content: center; }
+    .nav-btn { flex: 1; text-align: center; padding: 7px 8px; font-size: 12.5px; }
+    .question-card { padding: 16px; }
+  }
+</style>
+</head>
+<body>
+
+<header class="app-header">
+  <div class="header-inner">
+    <div class="brand">
+      <div class="brand-logo">SPI</div>
+      <div>
+        <div class="brand-title">SPI3-G 非言語 反復演習トレーナー</div>
+        <span class="brand-sub">ペーパーテスト方式・電卓不可（手計算前提）</span>
+      </div>
+    </div>
+    <nav class="nav-tabs" aria-label="メインナビゲーション">
+      <button type="button" class="nav-btn active" data-tab="start">演習スタート</button>
+      <button type="button" class="nav-btn" data-tab="dashboard">成績ダッシュボード</button>
+      <button type="button" class="nav-btn" data-tab="data">データ管理</button>
+    </nav>
+  </div>
+</header>
+
+<main class="container">
+  <!-- VIEW 1: START -->
+  <section id="view-start" class="view active">
+    <div class="kpi-grid" id="start-kpi-grid"></div>
+
+    <div class="card">
+      <h2 class="card-title">
+        <span>出題モードを選択</span>
+        <span class="badge badge-navy" id="bank-summary-badge">収録問題数: 30問</span>
+      </h2>
+      <p class="section-desc">本番ペーパーテストと同様に解答中は正誤を表示せず、1問ごとの累積所要時間（秒）を自動計測します。</p>
+
+      <div class="mode-grid" id="mode-grid">
+        <button type="button" class="mode-card selected" data-mode="mini">
+          <div class="mode-card-head">
+            <span class="mode-title">1. ミニ模試</span>
+            <span class="badge badge-navy">10問 / 12分</span>
+          </div>
+          <p class="mode-desc">問題バンクから各単元バランスよくランダム抽出。未出題・前回不正解の問題をやや優先します。</p>
+          <span class="mode-meta">スキマ時間の反復演習に最適</span>
+        </button>
+
+        <button type="button" class="mode-card" data-mode="full">
+          <div class="mode-card-head">
+            <span class="mode-title">2. 本番フル模試</span>
+            <span class="badge badge-navy" id="full-mode-badge">30問 / 40分</span>
+          </div>
+          <p class="mode-desc">全30問をランダム順で一気に出題。時間配分（1問平均80秒以内）と持久力を本番形式で訓練します。</p>
+          <span class="mode-meta">標準18問＋応用12問の総合実力テスト</span>
+        </button>
+
+        <button type="button" class="mode-card" data-mode="weak">
+          <div class="mode-card-head">
+            <span class="mode-title">3. 弱点克服モード</span>
+            <span class="badge badge-warn" id="weak-mode-badge">対象 0問</span>
+          </div>
+          <p class="mode-desc">過去に「不正解」または「80秒超過」した問題だけを自動抽出して集中的に解き直します。</p>
+          <span class="mode-meta">苦手潰し・スピード強化に特化</span>
+        </button>
+
+        <button type="button" class="mode-card" data-mode="category">
+          <div class="mode-card-head">
+            <span class="mode-title">4. 単元別特訓モード</span>
+            <span class="badge badge-std">単元指定</span>
+          </div>
+          <p class="mode-desc">選んだ単元の問題だけをまとめて演習。特定の苦手分野の解法パターンを定着させます。</p>
+          <span class="mode-meta">7単元＋インポート単元に対応</span>
+        </button>
+      </div>
+
+      <div class="config-bar">
+        <div class="config-fields">
+          <div class="field-group" id="category-select-wrap" style="display:none;">
+            <label class="field-label" for="category-select">特訓する単元</label>
+            <select id="category-select" class="select"></select>
+          </div>
+          <div class="field-group">
+            <label class="field-label" for="time-limit-input">制限時間（分）</label>
+            <input type="number" id="time-limit-input" class="input" min="1" max="180" value="12" style="width:110px;">
+          </div>
+          <label class="checkbox-label">
+            <input type="checkbox" id="no-limit-check">
+            制限時間なし
+          </label>
+          <label class="checkbox-label">
+            <input type="checkbox" id="show-qtimer-init" checked>
+            1問ごとの経過時間を表示
+          </label>
+        </div>
+        <button type="button" id="start-exam-btn" class="btn btn-primary btn-lg">演習を開始する</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- VIEW 2: EXAM -->
+  <section id="view-exam" class="view">
+    <div class="exam-topbar">
+      <div class="exam-meta">
+        <span class="badge badge-navy" id="exam-mode-label">ミニ模試</span>
+        <strong id="exam-progress-text" style="font-size:14.5px; color:var(--navy);">第 1 問 / 全 10 問</strong>
+      </div>
+      <div class="exam-timers">
+        <div class="timer-pill" id="overall-timer-pill">残り 12:00</div>
+        <div class="timer-pill q-timer" id="question-timer-pill">この問題 00:00</div>
+        <button type="button" class="btn btn-secondary btn-sm" id="toggle-qtimer-btn">経過時間を隠す</button>
+        <button type="button" class="btn btn-primary btn-sm" id="finish-exam-btn">採点する</button>
+      </div>
+    </div>
+
+    <div class="exam-layout">
+      <div class="question-card">
+        <div class="q-head">
+          <div style="display:flex; align-items:center; gap:8px; flex-wrap:wrap;">
+            <span class="q-num-title" id="q-number-heading">問 1</span>
+            <span class="badge badge-navy" id="q-category-badge">推論</span>
+            <span class="badge badge-std" id="q-diff-badge">標準</span>
+          </div>
+          <button type="button" class="btn btn-secondary btn-sm" id="flag-toggle-btn">あとで見直す（フラグ）</button>
+        </div>
+
+        <div class="q-body" id="q-text"></div>
+        <div id="q-table-container"></div>
+        <div class="choices-list" id="q-choices"></div>
+
+        <div class="q-footer">
+          <button type="button" class="btn btn-secondary" id="prev-q-btn">← 前の問題</button>
+          <span style="font-size:12.5px; color:var(--text-muted);" id="q-shortcut-hint">数字キー 1〜5 で選択可能</span>
+          <button type="button" class="btn btn-primary" id="next-q-btn">次の問題 →</button>
+        </div>
+      </div>
+
+      <aside class="nav-panel">
+        <div class="nav-panel-title">
+          <span>問題一覧</span>
+          <span id="nav-answered-count" style="font-weight:600; color:var(--text-sub);">回答 0/10</span>
+        </div>
+        <div class="nav-grid" id="exam-nav-grid"></div>
+        <div class="nav-legend">
+          <span><i class="legend-dot" style="background:#fff; border:1.5px solid var(--border-strong);"></i>未回答</span>
+          <span><i class="legend-dot" style="background:var(--navy);"></i>回答済</span>
+          <span><i class="legend-dot" style="background:#f59e0b; border-radius:50%;"></i>フラグ</span>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <!-- VIEW 3: RESULT / HISTORY DETAIL -->
+  <section id="view-result" class="view">
+    <div style="display:flex; align-items:center; justify-content:space-between; gap:10px; flex-wrap:wrap; margin-bottom:14px;">
+      <div>
+        <h2 style="margin:0; font-size:19px; color:var(--navy);" id="result-heading">採点結果</h2>
+        <div style="font-size:13px; color:var(--text-muted);" id="result-sub"></div>
+      </div>
+      <div style="display:flex; gap:8px; flex-wrap:wrap;">
+        <button type="button" class="btn btn-warn btn-sm" id="retry-weak-from-result-btn" style="display:none;">この回の不正解・80秒超だけ解き直す</button>
+        <button type="button" class="btn btn-secondary btn-sm" id="result-to-dash-btn">成績ダッシュボードへ</button>
+        <button type="button" class="btn btn-primary btn-sm" id="result-to-start-btn">新しい演習を始める</button>
+      </div>
+    </div>
+
+    <div class="kpi-grid" id="result-kpi-grid"></div>
+
+    <div class="card">
+      <div class="card-title">
+        <span>問題別の正誤・所要時間・解説</span>
+        <div class="filter-bar" id="result-filter-bar" style="margin-bottom:0;"></div>
+      </div>
+      <div id="result-questions-list"></div>
+    </div>
+  </section>
+
+  <!-- VIEW 4: DASHBOARD -->
+  <section id="view-dashboard" class="view">
+    <div style="display:flex; align-items:center; justify-content:space-between; gap:10px; flex-wrap:wrap; margin-bottom:14px;">
+      <h2 style="margin:0; font-size:19px; color:var(--navy);">成績ダッシュボード・弱点推移</h2>
+      <button type="button" class="btn btn-danger btn-sm" id="reset-history-btn">履歴をリセット</button>
+    </div>
+
+    <div class="kpi-grid" id="dash-kpi-grid"></div>
+
+    <div class="dash-grid">
+      <div class="card" style="margin-bottom:0;">
+        <h3 class="card-title">
+          <span>正答率・平均解答時間の推移</span>
+          <span style="font-size:11.5px; font-weight:500; color:var(--text-muted);">青：正答率(%) ／ 橙：平均秒数(秒)</span>
+        </h3>
+        <div class="chart-box" id="trend-chart-box"></div>
+      </div>
+
+      <div class="card" style="margin-bottom:0;">
+        <h3 class="card-title">
+          <span>単元別レーダーチャート（正答率）</span>
+          <span style="font-size:11.5px; font-weight:500; color:var(--text-muted);">破線＝目標70%</span>
+        </h3>
+        <div class="chart-box" id="radar-chart-box"></div>
+      </div>
+    </div>
+
+    <div class="card">
+      <h3 class="card-title">
+        <span>単元別パフォーマンス一覧</span>
+        <span class="badge badge-ng">赤系・橙系ハイライト：正答率70%未満 または 平均80秒超</span>
+      </h3>
+      <div class="std-table-wrap" id="category-stats-table"></div>
+    </div>
+
+    <div class="card">
+      <h3 class="card-title">
+        <span>過去の受験履歴（新しい順）</span>
+        <span style="font-size:12px; font-weight:500; color:var(--text-muted);">行をクリックすると詳細・解説を再確認できます</span>
+      </h3>
+      <div class="std-table-wrap" id="history-list-table"></div>
+    </div>
+  </section>
+
+  <!-- VIEW 5: DATA MANAGEMENT -->
+  <section id="view-data" class="view">
+    <div class="card">
+      <h2 class="card-title">
+        <span>1. 問題データのJSONインポート（問題バンク拡張）</span>
+        <span class="badge badge-navy" id="data-bank-count">内蔵30問 ＋ 追加0問</span>
+      </h2>
+      <p class="section-desc">JSON配列形式の問題データを読み込むと、現在の問題バンクに追加され、全モードで出題対象になります。</p>
+
+      <div class="field-group" style="margin-bottom:10px;">
+        <label class="field-label" for="import-questions-text">問題JSONを貼り付け、またはJSONファイルを選択</label>
+        <textarea id="import-questions-text" class="textarea" rows="5" placeholder='[{"category":"損益算","difficulty":"標準","question":"...","choices":["A","B","C","D","E"],"answer":0,"explanation":"...","pitfall":"..."}]'></textarea>
+      </div>
+      <div class="data-actions">
+        <button type="button" class="btn btn-primary btn-sm" id="import-questions-btn">テキストから問題を追加</button>
+        <button type="button" class="btn btn-secondary btn-sm" id="import-questions-file-btn">JSONファイルから追加</button>
+        <input type="file" id="import-questions-file" class="file-input-hidden" accept=".json,application/json">
+        <button type="button" class="btn btn-danger btn-sm" id="clear-custom-questions-btn">追加問題をすべて削除</button>
+      </div>
+
+      <div style="margin-top:18px;">
+        <div style="display:flex; align-items:center; justify-content:space-between; gap:8px; flex-wrap:wrap;">
+          <strong style="font-size:13px; color:var(--navy);">フォーマット例（tableは資料の読み取り時のみ任意指定）</strong>
+          <button type="button" class="btn btn-secondary btn-sm" id="copy-sample-json-btn">サンプルJSONをコピー</button>
+        </div>
+        <pre class="code-sample" id="sample-question-json"></pre>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2 class="card-title">2. 成績履歴のJSONエクスポート／インポート</h2>
+      <p class="section-desc">別の端末やブラウザへ移行する際、これまでの受験履歴をJSONファイルとして書き出し・引き継ぎできます。</p>
+
+      <div class="data-actions" style="margin-bottom:16px;">
+        <button type="button" class="btn btn-primary btn-sm" id="export-history-btn">成績履歴をJSONダウンロード</button>
+        <button type="button" class="btn btn-secondary btn-sm" id="copy-history-btn">成績履歴JSONをクリップボードにコピー</button>
+      </div>
+
+      <div class="field-group" style="margin-bottom:10px;">
+        <label class="field-label" for="import-history-text">引き継ぐ成績履歴JSONを貼り付け、またはファイルを選択</label>
+        <textarea id="import-history-text" class="textarea" rows="4" placeholder='エクスポートした成績履歴JSON配列を貼り付けてください'></textarea>
+      </div>
+      <div style="display:flex; gap:16px; flex-wrap:wrap; margin-bottom:10px;">
+        <label class="checkbox-label"><input type="radio" name="history-import-mode" value="merge" checked> 既存の履歴にマージ（重複除外）</label>
+        <label class="checkbox-label"><input type="radio" name="history-import-mode" value="replace"> 既存の履歴を上書き</label>
+      </div>
+      <div class="data-actions">
+        <button type="button" class="btn btn-primary btn-sm" id="import-history-btn">テキストから履歴を読み込む</button>
+        <button type="button" class="btn btn-secondary btn-sm" id="import-history-file-btn">JSONファイルから読み込む</button>
+        <input type="file" id="import-history-file" class="file-input-hidden" accept=".json,application/json">
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- Modal -->
+<div class="modal-backdrop" id="app-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+  <div class="modal">
+    <h3 class="modal-title" id="modal-title">確認</h3>
+    <p class="modal-body" id="modal-body"></p>
+    <div class="modal-actions">
+      <button type="button" class="btn btn-secondary btn-sm" id="modal-cancel-btn">キャンセル</button>
+      <button type="button" class="btn btn-primary btn-sm" id="modal-confirm-btn">実行する</button>
+    </div>
+  </div>
+</div>
+
+<!-- Toast -->
+<div class="toast" id="app-toast" role="status" aria-live="polite"></div>
+
+<script>
+(function() {
+  'use strict';
+
+  /* =========================================================
+     1. BUILT-IN QUESTION BANK (30 Verified SPI3-G Questions)
+        標準: 18問 / 応用: 12問 across 7 categories
+     ========================================================= */
+  const BUILTIN_QUESTIONS = [
+    // --- 1. 推論 (5問: 標準3, 応用2) ---
+    {
+      id: "spi-01",
+      category: "推論",
+      difficulty: "標準",
+      question: "P、Q、R、S、Tの5人が100m走で順位を競った（同着はない）。結果について次の3つのことが分かっている。\n\n(1) PはQより速い。\n(2) QはRより速い。\n(3) SはPより遅く、Tより速い。\n\nこのとき、必ず正しいと言えるものはどれか。",
+      choices: [
+        "Pは1位である",
+        "Qは2位である",
+        "SはRより速い",
+        "Rは5位である",
+        "TはQより遅い"
+      ],
+      answer: 0,
+      explanation: "速い方を左に並べて不等号で表すと、\n(1)(2)より：P ＞ Q ＞ R\n(3)より：P ＞ S ＞ T\n\nPはQ・R・S・Tの全員より速いため、Pが1位であることは必ず確定する。\n一方、Q・Rの組とS・Tの組の間の優劣は分からないため、2位以下やR・Tのどちらが5位かは確定しない。",
+      pitfall: "条件が2つの枝（P＞Q＞R と P＞S＞T）に分かれているのに、勝手に「Q＞S」などと繋げてしまうミスに注意。"
+    },
+    {
+      id: "spi-02",
+      category: "推論",
+      difficulty: "標準",
+      question: "1個80円のりんご、1個50円のみかん、1個30円のバナナをそれぞれ1個以上買い、合計で10個、代金はちょうど550円だった。みかんは何個買ったか。",
+      choices: ["2個", "3個", "4個", "5個", "6個"],
+      answer: 3,
+      explanation: "りんごをa個、みかんをb個、バナナをc個（a, b, cは1以上の整数）とする。\n① a ＋ b ＋ c ＝ 10\n② 80a ＋ 50b ＋ 30c ＝ 550  → 両辺を10で割ると 8a ＋ 5b ＋ 3c ＝ 55\n\n①×3より 3a ＋ 3b ＋ 3c ＝ 30。これを②から引くと、\n5a ＋ 2b ＝ 25\n\n2bは偶数なので5aは奇数となり、aは奇数。\n・a＝1のとき：2b＝20 → b＝10（合計10個を超えるため不可）\n・a＝3のとき：2b＝10 → b＝5、c＝10－3－5＝2（条件を満たす）\n・a＝5のとき：2b＝0 → b＝0（1個以上の条件に反するため不可）\nよって、みかんは5個。",
+      pitfall: "「それぞれ1個以上」の条件を見落として a＝5, b＝0 を候補に入れたり、問題が問うているのが「りんご」か「みかん」かを取り違えやすい。"
+    },
+    {
+      id: "spi-03",
+      category: "推論",
+      difficulty: "標準",
+      question: "次の2つの命題がいずれも正しいとする。\n\n・「営業部の社員は全員、運転免許を持っている」\n・「運転免許を持っている人は全員、20歳以上である」\n\nこのとき、必ず正しいと言えるものはどれか。",
+      choices: [
+        "運転免許を持っている人は全員、営業部の社員である",
+        "20歳以上の人は全員、運転免許を持っている",
+        "営業部の社員でない人は、運転免許を持っていない",
+        "20歳未満の人は、営業部の社員ではない",
+        "20歳以上の人の中には、営業部の社員ではない人はいない"
+      ],
+      answer: 3,
+      explanation: "命題を矢印で表すと、\n「営業部の社員」→「運転免許を持っている」→「20歳以上」\nよって三段論法により、「営業部の社員」→「20歳以上」が成り立つ。\n\nある命題が真のとき、その「対偶（逆にして否定）」も必ず真になる。\n対偶をとると：「20歳未満（20歳以上ではない）」→「営業部の社員ではない」。\nしたがって「20歳未満の人は、営業部の社員ではない」が必ず正しい。",
+      pitfall: "「逆（B→A）」や「裏（Aでない→Bでない）」を正しいと誤認するのが最頻出ミス。必ず「対偶（Bでない→Aでない）」を確認する。"
+    },
+    {
+      id: "spi-04",
+      category: "推論",
+      difficulty: "応用",
+      question: "A、B、C、Dの4人の中から1人だけ当選者が出た。4人の発言のうち、1人だけが本当のことを言い、残りの3人は嘘をついている。\n\nA「当選したのはBだ」\nB「当選したのはDだ」\nC「私は当選していない」\nD「Bの発言は嘘だ」\n\n当選したのは誰か。",
+      choices: ["A", "B", "C", "D", "これだけの条件では確定しない"],
+      answer: 2,
+      explanation: "BとDの発言は互いに矛盾しているため、BとDのどちらか1人が必ず「本当」、もう1人が「嘘」になる。\n本当のことを言っているのは全体で1人だけなので、残りのAとCは2人とも「嘘」と確定する。\n\nC「私は当選していない」が嘘であることから、当選したのはCである。\n（検算：当選者がCのとき、Aは嘘、Bは嘘、Cは嘘、Dは本当となり、本当が1人だけという条件に完全に一致する。）",
+      pitfall: "総当たりで調べても解けるが、矛盾ペア（BとD）に気づくと15秒で解ける。最後に「誰が本当か」ではなく「誰が当選か」を問われている点に注意。"
+    },
+    {
+      id: "spi-05",
+      category: "推論",
+      difficulty: "応用",
+      question: "A、B、C、D、Eの5チームが総当たり戦（引き分けなし）を行った。結果について以下の5つのことが分かっている。\n\n(1) Aは3勝1敗だった。\n(2) Bは全敗だった。\n(3) CはAに勝った。\n(4) Cは2勝2敗だった。\n(5) Dの勝ち数はEの勝ち数より多い。\n\nDの勝敗成績として正しいものはどれか。",
+      choices: ["4勝0敗", "3勝1敗", "2勝2敗", "1勝3敗", "0勝4敗"],
+      answer: 1,
+      explanation: "5チームの総当たり戦は全10試合（勝ち数の合計も10）。各チームは4試合行う。\n・(2)よりBは0勝4敗（A, C, D, Eは全員Bに勝っている）。\n・(1)(3)よりAは3勝1敗でCに負けたので、AはB・D・Eの3チームに勝っている。\n・(4)よりCは2勝2敗。すでにAとBに勝っているので、残りのDとEには負けている。\n\nこの時点で、DはAに負け、BとCに勝っている（2勝1敗）。Eも同様にAに負け、BとCに勝っている（2勝1敗）。\n最後に残った直接対決「D対E」で、(5)よりDの勝ち数が多いのでDがEに勝った。\nよってDは3勝1敗、Eは2勝2敗となる。",
+      pitfall: "Aの勝ち星（B,D,Eに勝利）とCの負け星（D,Eに敗北）を星取表に正確に落とさないと、DとEの残り試合を見落としやすい。"
+    },
+
+    // --- 2. 損益算 (5問: 標準3, 応用2) ---
+    {
+      id: "spi-06",
+      category: "損益算",
+      difficulty: "標準",
+      question: "原価1,200円の品物に35%の利益を見込んで定価をつけたが、売れなかったので定価の20%引きで売った。このときの利益はいくらか。",
+      choices: ["72円", "84円", "96円", "120円", "180円"],
+      answer: 2,
+      explanation: "定価 ＝ 1,200 × (1 ＋ 0.35) ＝ 1,200 × 1.35 ＝ 1,620円\n売価 ＝ 1,620 × (1 － 0.20) ＝ 1,620 × 0.8 ＝ 1,296円\n利益 ＝ 売価 － 原価 ＝ 1,296 － 1,200 ＝ 96円\n\n【手計算のコツ】\n1.35 × 0.8 ＝ 1.08 なので、利益率は8%。\n1,200 × 0.08 ＝ 96円 と暗算レベルで求められる。",
+      pitfall: "「35%増して20%引くから利益15%（180円）」と単純引き算してしまうのが典型ミス。20%引きは定価に対してかかる。"
+    },
+    {
+      id: "spi-07",
+      category: "損益算",
+      difficulty: "標準",
+      question: "原価2,000円の品物に40%の利益を見込んで定価をつけた。この品物を定価から何%引きで売ると、原価に対して12%の利益が得られるか。",
+      choices: ["15%", "18%", "20%", "25%", "28%"],
+      answer: 2,
+      explanation: "定価 ＝ 2,000 × 1.4 ＝ 2,800円\n目標売価 ＝ 2,000 × 1.12 ＝ 2,240円\n割引額 ＝ 2,800 － 2,240 ＝ 560円\n割引率 ＝ 560 ÷ 2,800 ＝ 0.2 ＝ 20%\n\n【手計算のコツ】\n原価を1とすると、1.12 ÷ 1.4 ＝ 0.8 なので、定価の80%＝20%引きと即座に出せる。",
+      pitfall: "割引額560円を「定価2,800円」ではなく「原価2,000円」で割って28%と誤答しないよう注意。"
+    },
+    {
+      id: "spi-08",
+      category: "損益算",
+      difficulty: "標準",
+      question: "ある品物に原価の25%の利益を見込んで定価をつけ、定価の10%引きで売ったところ、利益は150円だった。この品物の原価はいくらか。",
+      choices: ["900円", "1,000円", "1,125円", "1,200円", "1,500円"],
+      answer: 3,
+      explanation: "原価を x 円とする。\n定価 ＝ 1.25x\n売価 ＝ 1.25x × 0.9 ＝ 1.125x\n利益 ＝ 1.125x － x ＝ 0.125x\n\n0.125x ＝ 150\n0.125 ＝ 1/8 なので、x ＝ 150 × 8 ＝ 1,200円。",
+      pitfall: "0.125＝1/8 の分数変換を知っていると、150 ÷ 0.125 の筆算を省けて計算ミスと時間を大幅に減らせる。"
+    },
+    {
+      id: "spi-09",
+      category: "損益算",
+      difficulty: "応用",
+      question: "原価400円の商品を120個仕入れた。原価の50%の利益を見込んで定価をつけ、全体の4分の3は定価で売れたが、残りは定価の25%引きで売り切った。全体の利益はいくらか。",
+      choices: ["15,000円", "18,000円", "19,500円", "21,000円", "22,500円"],
+      answer: 2,
+      explanation: "・仕入れ総額 ＝ 400 × 120 ＝ 48,000円\n・定価 ＝ 400 × 1.5 ＝ 600円（1個あたりの利益：200円）\n・割引売価 ＝ 600 × 0.75 ＝ 450円（1個あたりの利益：50円）\n・定価で売れた個数 ＝ 120 × 3/4 ＝ 90個\n・割引で売れた個数 ＝ 120 － 90 ＝ 30個\n\n全体の利益 ＝ (200円 × 90個) ＋ (50円 × 30個)\n＝ 18,000 ＋ 1,500 ＝ 19,500円。",
+      pitfall: "総売上（67,500円）から総原価（48,000円）を引く方法でも良いが、1個あたりの利益で計算する方が桁が小さくミスしにくい。"
+    },
+    {
+      id: "spi-10",
+      category: "損益算",
+      difficulty: "応用",
+      question: "1個200円のケーキを100個仕入れた。このうち10%は傷んで廃棄することになった。残りのケーキをすべて同じ価格で売り、仕入れ総額に対して26%の利益を得るには、1個いくらで売ればよいか。",
+      choices: ["252円", "260円", "270円", "280円", "290円"],
+      answer: 3,
+      explanation: "・仕入れ総額 ＝ 200 × 100 ＝ 20,000円\n・目標の総売上 ＝ 20,000 × 1.26 ＝ 25,200円\n・販売できる個数 ＝ 100 × (1 － 0.10) ＝ 90個\n・1個あたりの売価 ＝ 25,200 ÷ 90 ＝ 280円。",
+      pitfall: "廃棄した10個分の仕入れ代（2,000円）も仕入れ総額に含まれる点に注意。90個分の原価に対して26%の利益と誤解しやすい。"
+    },
+
+    // --- 3. 割合・比／料金の割引 (4問: 標準2, 応用2) ---
+    {
+      id: "spi-11",
+      category: "割合・比／料金の割引",
+      difficulty: "標準",
+      question: "ある店舗の今月の来客数は先月より20%増加し、客単価は先月より15%減少した。今月の売上高は先月と比べて何%増減したか。",
+      choices: ["5%増加", "2%増加", "増減なし（0%）", "2%減少", "5%減少"],
+      answer: 1,
+      explanation: "売上高 ＝ 来客数 × 客単価。\n先月の来客数を1、客単価を1とすると、先月の売上高は 1 × 1 ＝ 1。\n今月の来客数は 1.20、客単価は 0.85 となるため、\n今月の売上高 ＝ 1.20 × 0.85 ＝ 1.02。\nよって先月比で 2%増加。",
+      pitfall: "「＋20%と－15%だから＋5%」と足し引きしてしまうのが典型ミス。掛け算の要素は必ず倍率で掛ける。"
+    },
+    {
+      id: "spi-12",
+      category: "割合・比／料金の割引",
+      difficulty: "標準",
+      question: "ある美術館の入館料は1人600円だが、30人以上の団体では全員が20%引きになる。何人以上であれば、実際の人数分の通常料金を払うより、30人分の団体料金を払う方が安くなるか。",
+      choices: ["23人", "24人", "25人", "26人", "27人"],
+      answer: 2,
+      explanation: "30人分の団体料金 ＝ 600 × 30 × 0.8 ＝ 14,400円\n通常料金で14,400円になる人数 ＝ 14,400 ÷ 600 ＝ 24人。\n（あるいは 30 × 0.8 ＝ 24人 と1人あたり600円を使わずに即計算できる。）\n\n24人のときは通常料金と団体料金が同額（14,400円）になる。\n「団体料金の方が安くなる」のは 25人以上。",
+      pitfall: "計算で出た「24人」をそのまま選んでしまうのが超定番のひっかけ！24人は同額であり、「安くなる」のは25人から。"
+    },
+    {
+      id: "spi-13",
+      category: "割合・比／料金の割引",
+      difficulty: "応用",
+      question: "兄と弟の所持金の比は5：3だったが、兄が弟に600円渡したところ、2人の所持金の比は7：5になった。初めの兄の所持金はいくらか。",
+      choices: ["6,000円", "7,500円", "8,400円", "9,000円", "10,500円"],
+      answer: 3,
+      explanation: "【方法1：方程式】\n初めの所持金を兄5x円、弟3x円とする。\n(5x － 600) ： (3x ＋ 600) ＝ 7 ： 5\n5(5x － 600) ＝ 7(3x ＋ 600)\n25x － 3,000 ＝ 21x ＋ 4,200\n4x ＝ 7,200  →  x ＝ 1,800\n初めの兄の所持金 ＝ 5 × 1,800 ＝ 9,000円。\n\n【方法2：合計不変の比揃え（時短）】\n2人の合計は変わらない。5＋3＝8、7＋5＝12 なので最小公倍数24に揃える。\n初め＝15：9、後＝14：10。比の「1」が600円に相当するので、兄は 15 × 600 ＝ 9,000円。",
+      pitfall: "兄から600円引くだけで、弟に600円足すのを忘れるミスに注意。合計不変の比揃えを使うと15秒ほどで解ける。"
+    },
+    {
+      id: "spi-14",
+      category: "割合・比／料金の割引",
+      difficulty: "応用",
+      question: "ある印刷店のチラシ印刷料金は、基本料金が1,600円で、100枚までは1枚24円、100枚を超えた分は1枚16円である。1枚あたりの平均単価を21円以下にするには、最低何枚注文する必要があるか。",
+      choices: ["400枚", "440枚", "450枚", "480枚", "500枚"],
+      answer: 3,
+      explanation: "注文枚数を n 枚（n ＞ 100）とする。\n総料金 ＝ 1,600 ＋ (24 × 100) ＋ 16 × (n － 100)\n＝ 1,600 ＋ 2,400 ＋ 16n － 1,600\n＝ 2,400 ＋ 16n\n\n平均単価が21円以下 ⇔ 総料金 ≦ 21n なので、\n2,400 ＋ 16n ≦ 21n\n2,400 ≦ 5n\nn ≧ 480\nよって最低480枚。",
+      pitfall: "100枚を超えた分を 16n としてしまい、最初の100枚との差額（8円×100枚＝800円）を計上し忘れるミスが非常に多い。"
+    },
+
+    // --- 4. 仕事算／速度算 (4問: 標準2, 応用2) ---
+    {
+      id: "spi-15",
+      category: "仕事算／速度算",
+      difficulty: "標準",
+      question: "ある仕事をAが1人で行うと12日、Bが1人で行うと20日かかる。この仕事をAとBの2人で一緒に行うと、作業を始めてから何日目に終わるか。",
+      choices: ["6日目", "7日目", "8日目", "9日目", "10日目"],
+      answer: 2,
+      explanation: "全体の仕事量を12と20の最小公倍数「60」とおく。\n・Aの1日の仕事量 ＝ 60 ÷ 12 ＝ 5\n・Bの1日の仕事量 ＝ 60 ÷ 20 ＝ 3\n・2人合わせた1日の仕事量 ＝ 5 ＋ 3 ＝ 8\n\nかかる日数 ＝ 60 ÷ 8 ＝ 7.5日。\n7日間では終わらず、8日目の途中で完了するため、答えは「8日目」。",
+      pitfall: "「7.5日」を四捨五入・切り捨てして「7日目」にしてしまうミスに注意。「何日目に終わるか」は小数点以下を切り上げる。"
+    },
+    {
+      id: "spi-16",
+      category: "仕事算／速度算",
+      difficulty: "標準",
+      question: "1周1,800mの池の周りを、Aは分速80m、Bは分速70mで同じ地点から同時に反対方向へ歩き始めた。2人が初めて出会うのは出発してから何分後か。",
+      choices: ["10分後", "11分後", "12分後", "15分後", "18分後"],
+      answer: 2,
+      explanation: "反対方向に進むので、2人の近づく速さは速さの和になる。\n1分間に近づく距離 ＝ 80 ＋ 70 ＝ 150m/分\n出会うまでの時間 ＝ 1,800 ÷ 150 ＝ 12分後。",
+      pitfall: "「反対方向＝和」「同じ方向（追い越し）＝差」を取り違えないこと。1,800 ÷ 150 は 180 ÷ 15 ＝ 12 とゼロを消して計算する。"
+    },
+    {
+      id: "spi-17",
+      category: "仕事算／速度算",
+      difficulty: "応用",
+      question: "ある仕事を終えるのに、A1人では15日、B1人では10日かかる。初めAとBの2人で4日間作業し、残りをA1人で行ったところ、仕事が終わるまでに全部で何日かかったか。",
+      choices: ["5日", "7日", "8日", "9日", "10日"],
+      answer: 3,
+      explanation: "全体の仕事量を15と10の最小公倍数「30」とおく。\n・Aの1日の仕事量 ＝ 30 ÷ 15 ＝ 2\n・Bの1日の仕事量 ＝ 30 ÷ 10 ＝ 3\n\n初め4日間の作業量 ＝ (2 ＋ 3) × 4 ＝ 20\n残りの仕事量 ＝ 30 － 20 ＝ 10\n残りをA1人で行う日数 ＝ 10 ÷ 2 ＝ 5日\n\n全部でかかった日数 ＝ 4 ＋ 5 ＝ 9日。",
+      pitfall: "A1人で行った「5日」をそのまま答えてしまうのが定番のうっかりミス。問題文の「全部で何日かかったか」を必ず確認する。"
+    },
+    {
+      id: "spi-18",
+      category: "仕事算／速度算",
+      difficulty: "応用",
+      question: "家から駅までの距離は3.6kmである。初めは分速60mで歩き、途中から分速180mで走ったところ、全体で40分かかった。走った距離は何mか。",
+      choices: ["1,200m", "1,500m", "1,800m", "2,100m", "2,400m"],
+      answer: 2,
+      explanation: "まず単位をmに統一する：3.6km ＝ 3,600m。\n走った時間を t 分とすると、歩いた時間は (40 － t) 分。\n60(40 － t) ＋ 180t ＝ 3,600\n2,400 － 60t ＋ 180t ＝ 3,600\n120t ＝ 1,200  →  t ＝ 10分\n\n走った距離 ＝ 分速180m × 10分 ＝ 1,800m。",
+      pitfall: "3.6kmを360mと変換ミスしたり、時間（10分）や歩いた距離（1,800mはたまたま同値だが別値の問題も多い）と混同しないこと。"
+    },
+
+    // --- 5. 場合の数・確率 (4問: 標準2, 応用2) ---
+    {
+      id: "spi-19",
+      category: "場合の数・確率",
+      difficulty: "標準",
+      question: "A、B、C、D、Eの5人が横1列に並ぶとき、AとBが隣り合う並び方は何通りあるか。",
+      choices: ["24通り", "36通り", "48通り", "60通り", "96通り"],
+      answer: 2,
+      explanation: "隣り合うAとBを1つの塊（[AB]）とみなすと、塊とC・D・Eの計4つの並び方は、\n4! ＝ 4 × 3 × 2 × 1 ＝ 24通り。\n\nそれぞれの並び方に対して、塊の中でのAとBの並び順（AB または BA）が 2! ＝ 2通りある。\nよって 24 × 2 ＝ 48通り。",
+      pitfall: "塊の中の並び替え（×2）を掛け忘れて「24通り」を選んでしまうミスが非常に多い。"
+    },
+    {
+      id: "spi-20",
+      category: "場合の数・確率",
+      difficulty: "標準",
+      question: "赤玉3個、白玉4個が入った袋から同時に2個の玉を取り出すとき、少なくとも1個が赤玉である確率はいくらか。",
+      choices: ["2/7", "3/7", "4/7", "5/7", "6/7"],
+      answer: 3,
+      explanation: "「少なくとも1個が赤玉」の余事象は「2個とも白玉」。\n・全7個から2個選ぶ組み合わせ：7C2 ＝ (7 × 6) ÷ 2 ＝ 21通り\n・白玉4個から2個選ぶ組み合わせ：4C2 ＝ (4 × 3) ÷ 2 ＝ 6通り\n\n2個とも白玉の確率 ＝ 6/21 ＝ 2/7\n求める確率 ＝ 1 － 2/7 ＝ 5/7。",
+      pitfall: "余事象の確率（2/7）を求めた時点で安心してしまい、1から引き忘れるミスに注意。"
+    },
+    {
+      id: "spi-21",
+      category: "場合の数・確率",
+      difficulty: "応用",
+      question: "男性5人、女性4人の中から4人の委員を選ぶとき、男性と女性がそれぞれ少なくとも1人含まれる選び方は何通りあるか。",
+      choices: ["100通り", "115通り", "120通り", "121通り", "125通り"],
+      answer: 2,
+      explanation: "余事象（全員男性、または全員女性）を全体から引くのが最も速い。\n・全9人から4人選ぶ：9C4 ＝ (9×8×7×6) ÷ (4×3×2×1) ＝ 126通り\n・全員男性（5人から4人）：5C4 ＝ 5通り\n・全員女性（4人から4人）：4C4 ＝ 1通り\n\n求める選び方 ＝ 126 － 5 － 1 ＝ 120通り。",
+      pitfall: "「全員男性（5通り）」だけを引いて「全員女性（1通り）」を引き忘れると121通りと誤答する。"
+    },
+    {
+      id: "spi-22",
+      category: "場合の数・確率",
+      difficulty: "応用",
+      question: "当たりくじが3本、はずれくじが7本入った箱がある。A、Bの順に1本ずつくじを引き、引いたくじは元に戻さない。AとBのうち、ちょうど1人だけが当たる確率はいくらか。",
+      choices: ["7/30", "3/10", "7/15", "8/15", "3/5"],
+      answer: 2,
+      explanation: "ちょうど1人だけ当たるケースは次の2通り（互いに排反）。\n① Aが当たり、Bがはずれ：(3/10) × (7/9) ＝ 21/90\n② Aがはずれ、Bが当たり：(7/10) × (3/9) ＝ 21/90\n\n合計 ＝ 21/90 ＋ 21/90 ＝ 42/90 ＝ 7/15。",
+      pitfall: "①の「A当・B外（7/30）」だけを計算して②を足し忘れたり、元に戻さないのに分母を10のまま計算するミスに注意。"
+    },
+
+    // --- 6. 集合 (4問: 標準3, 応用1) ---
+    {
+      id: "spi-23",
+      category: "集合",
+      difficulty: "標準",
+      question: "社員80人にアンケートをとったところ、英語ができる人が48人、中国語ができる人が26人、両方ともできない人が18人だった。英語も中国語も両方できる人は何人か。",
+      choices: ["6人", "10人", "12人", "14人", "18人"],
+      answer: 2,
+      explanation: "英語または中国語の少なくとも一方できる人 ＝ 80 － 18 ＝ 62人。\nベン図の重なり（両方できる人）は、\n48 ＋ 26 － 62 ＝ 74 － 62 ＝ 12人。",
+      pitfall: "全体80人からそのまま引いてしまい（48＋26－80）、両方できない18人の処理で混乱するミスに注意。"
+    },
+    {
+      id: "spi-24",
+      category: "集合",
+      difficulty: "標準",
+      question: "学生100人のうち、A社を志望している人が64人、B社を志望している人が52人、A社とB社の両方を志望している人が28人いる。A社のみを志望し、B社を志望していない人は何人か。",
+      choices: ["12人", "24人", "28人", "36人", "48人"],
+      answer: 3,
+      explanation: "A社を志望している64人は、「A社のみ」と「A社・B社両方」の合計である。\nよって、A社のみを志望している人 ＝ 64 － 28 ＝ 36人。\n（なお、B社のみは 52－28＝24人、どちらも志望しない人は 100－(36＋28＋24)＝12人。）",
+      pitfall: "使わない数値（100人、52人）に惑わされて遠回りしがち。2×2のキャロル表を書くと一瞬で36人が見える。"
+    },
+    {
+      id: "spi-25",
+      category: "集合",
+      difficulty: "標準",
+      question: "あるクラスの生徒のうち、数学が好きな人は全体の60%、英語が好きな人は全体の55%、どちらも好きではない人は全体の15%である。数学と英語の両方が好きな人は全体の何%か。",
+      choices: ["15%", "20%", "25%", "30%", "35%"],
+      answer: 3,
+      explanation: "全体を100%とする。\n数学または英語の少なくとも一方が好きな人 ＝ 100% － 15% ＝ 85%。\n両方が好きな人 ＝ 60% ＋ 55% － 85% ＝ 115% － 85% ＝ 30%。",
+      pitfall: "60%＋55%－100%＝15% としてしまい、「どちらも好きではない15%」を加味し忘れるミスに注意。"
+    },
+    {
+      id: "spi-26",
+      category: "集合",
+      difficulty: "応用",
+      question: "生徒100人に3つの科目（国語・数学・英語）の履修状況を調べたところ、国語が85人、数学が80人、英語が75人だった。3科目すべてを履修している人数として考えられる最小値は何人か。",
+      choices: ["25人", "30人", "35人", "40人", "45人"],
+      answer: 3,
+      explanation: "「3科目すべて履修」を最小にするには、「履修していない人」をできるだけ重ならないように配置すればよい。\n・国語を非履修：100 － 85 ＝ 15人\n・数学を非履修：100 － 80 ＝ 20人\n・英語を非履修：100 － 75 ＝ 25人\n\nこれらが一切重ならないとき、少なくとも1科目を非履修の人数は最大で 15 ＋ 20 ＋ 25 ＝ 60人。\nよって、3科目すべてを履修している人数の最小値 ＝ 100 － 60 ＝ 40人。",
+      pitfall: "3つのベン図を直接描くと混乱しやすい。「履修していない人（余事象）」の人数を足して100から引く公式が最速かつ確実。"
+    },
+
+    // --- 7. 資料の読み取り (4問: 標準3, 応用1) ---
+    {
+      id: "spi-27",
+      category: "資料の読み取り",
+      difficulty: "標準",
+      question: "下の表は、ある小売店の2024年と2025年の部門別売上高を示したものである。2024年から2025年にかけての売上高の「伸び率」が最も高い部門はどれか、またその伸び率は何%か。",
+      table: {
+        caption: "部門別売上高の推移（単位：百万円）",
+        headers: ["部門", "2024年", "2025年"],
+        rows: [
+          ["食品", "200", "230"],
+          ["飲料", "150", "180"],
+          ["日用品", "100", "115"],
+          ["雑貨", "50", "75"],
+          ["合計", "500", "600"]
+        ]
+      },
+      choices: [
+        "食品（15%増）",
+        "飲料（20%増）",
+        "食品（30%増）",
+        "雑貨（25%増）",
+        "雑貨（50%増）"
+      ],
+      answer: 4,
+      explanation: "伸び率 ＝ (2025年 － 2024年) ÷ 2024年 × 100 で計算する。\n・食品：(230 － 200) ÷ 200 ＝ 30/200 ＝ 15%\n・飲料：(180 － 150) ÷ 150 ＝ 30/150 ＝ 20%\n・日用品：(115 － 100) ÷ 100 ＝ 15/100 ＝ 15%\n・雑貨：(75 － 50) ÷ 50 ＝ 25/50 ＝ 50%\n\nよって伸び率が最も高いのは「雑貨（50%増）」。",
+      pitfall: "増加額（食品・飲料は＋30百万円）の大きさに釣られたり、増加額25をそのまま25%と誤認しないこと。基準は必ず前年の値。"
+    },
+    {
+      id: "spi-28",
+      category: "資料の読み取り",
+      difficulty: "標準",
+      question: "下の表は、ある企業の支社別の社員数と年間売上高をまとめたものである。社員1人あたりの売上高が最も高い支社はどこか、またその金額はいくらか。",
+      table: {
+        caption: "支社別の社員数と年間売上高",
+        headers: ["支社", "社員数（人）", "年間売上高（億円）"],
+        rows: [
+          ["東京", "80", "360"],
+          ["大阪", "50", "240"],
+          ["名古屋", "40", "176"],
+          ["福岡", "30", "126"]
+        ]
+      },
+      choices: [
+        "東京（4.5億円）",
+        "大阪（4.6億円）",
+        "大阪（4.8億円）",
+        "名古屋（4.4億円）",
+        "福岡（4.2億円）"
+      ],
+      answer: 2,
+      explanation: "各支社の「年間売上高 ÷ 社員数」を計算する。\n・東京：360 ÷ 80 ＝ 4.5億円\n・大阪：240 ÷ 50 ＝ 4.8億円（24×2÷10で暗算可能）\n・名古屋：176 ÷ 40 ＝ 4.4億円\n・福岡：126 ÷ 30 ＝ 4.2億円\n\nよって最も高いのは「大阪（4.8億円）」。",
+      pitfall: "÷50は「2倍して100で割る」と瞬時に計算できる。全支社を丁寧に筆算するより、4.5億円を基準に見当をつけると速い。"
+    },
+    {
+      id: "spi-29",
+      category: "資料の読み取り",
+      difficulty: "標準",
+      question: "下の表は、主要3商品の2025年の売上高と、2024年を100とした前年比指数を示したものである。商品Aの2024年の売上高はいくらか。",
+      table: {
+        caption: "商品別売上高（2025年）と前年比指数",
+        headers: ["商品", "2025年売上高（万円）", "前年比指数（2024年＝100）"],
+        rows: [
+          ["商品A", "276", "115"],
+          ["商品B", "330", "110"],
+          ["商品C", "180", "90"]
+        ]
+      },
+      choices: ["230万円", "235万円", "240万円", "245万円", "250万円"],
+      answer: 2,
+      explanation: "2024年の売上高を x 万円とすると、2025年は115%（1.15倍）なので、\nx × 1.15 ＝ 276\nx ＝ 276 ÷ 1.15 ＝ 27,600 ÷ 115 ＝ 240万円。\n\n【手計算のコツ】\n115 ＝ 23 × 5 に注目するか、選択肢240万円を検算：240 × 0.15 ＝ 36、240 ＋ 36 ＝ 276万円と確認すると速い。",
+      pitfall: "276 × 0.85 ＝ 234.6 と掛けてしまうのが最頻出ミス。「15%増の逆算」は0.85を掛けるのではなく1.15で割る。"
+    },
+    {
+      id: "spi-30",
+      category: "資料の読み取り",
+      difficulty: "応用",
+      question: "下の表は、ある会社の2024年と2025年の事業別売上構成比（%）を示したものである。総売上高は2024年が400億円、2025年が500億円であった。2024年から2025年にかけて、事業Xの売上高は何%増加したか。",
+      table: {
+        caption: "事業別売上構成比の推移（総売上高：2024年 400億円 ／ 2025年 500億円）",
+        headers: ["事業", "2024年 構成比", "2025年 構成比"],
+        rows: [
+          ["事業X", "40%", "36%"],
+          ["事業Y", "35%", "32%"],
+          ["事業Z", "25%", "32%"],
+          ["合計", "100%", "100%"]
+        ]
+      },
+      choices: ["4.0%減少", "10.0%増加", "12.5%増加", "15.0%増加", "20.0%増加"],
+      answer: 2,
+      explanation: "構成比（%）だけでなく、総売上高を掛けて実数（億円）を求める。\n・2024年の事業X売上高 ＝ 400 × 0.40 ＝ 160億円\n・2025年の事業X売上高 ＝ 500 × 0.36 ＝ 180億円\n\n増加額 ＝ 180 － 160 ＝ 20億円\n増加率 ＝ 20 ÷ 160 ＝ 1/8 ＝ 0.125 ＝ 12.5%増加。",
+      pitfall: "構成比が40%→36%に下がっているため「減少した」と早合点するのが最大の罠。分母（総売上高）が増えているときは必ず実数を計算する。"
+    }
+  ];
+
+  /* =========================================================
+     2. STORAGE & APPLICATION STATE
+     ========================================================= */
+  const STORAGE_KEYS = {
+    HISTORY: 'spi3g_trainer_history_v1',
+    CUSTOM_QUESTIONS: 'spi3g_trainer_custom_questions_v1'
+  };
+  const CHOICE_LABELS = ['A', 'B', 'C', 'D', 'E'];
+  const OVER_TIME_THRESHOLD = 80; // 80 seconds
+
+  let state = {
+    activeTab: 'start',
+    selectedMode: 'mini',
+    customQuestions: [],
+    history: [],
+    exam: null,          // active exam session
+    viewingRecord: null, // record shown in result view
+    resultFilter: 'all'
+  };
+
+  let timerIntervalId = null;
+
+  function safeGetStorage(key, fallback) {
+    try {
+      const raw = localStorage.getItem(key);
+      if (!raw) return fallback;
+      const parsed = JSON.parse(raw);
+      return Array.isArray(parsed) ? parsed : fallback;
+    } catch (e) {
+      return fallback;
+    }
+  }
+
+  function safeSetStorage(key, value) {
+    try {
+      localStorage.setItem(key, JSON.stringify(value));
+      return true;
+    } catch (e) {
+      showToast('ブラウザの保存領域に書き込めませんでした（プライベートモード等の可能性があります）。', 'error');
+      return false;
+    }
+  }
+
+  function getAllQuestions() {
+    return BUILTIN_QUESTIONS.concat(state.customQuestions);
+  }
+
+  function getCategories() {
+    const seen = new Set();
+    const list = [];
+    getAllQuestions().forEach(q => {
+      if (!seen.has(q.category)) {
+        seen.add(q.category);
+        list.push(q.category);
+      }
+    });
+    return list;
+  }
+
+  /* =========================================================
+     3. UTILITIES (Formatting, Shuffle, Stats, Modal, Toast)
+     ========================================================= */
+  function escapeHtml(str) {
+    return String(str)
+      .replace(/&/g, '&amp;')
+      .replace(/</g, '&lt;')
+      .replace(/>/g, '&gt;')
+      .replace(/"/g, '&quot;')
+      .replace(/'/g, '&#39;');
+  }
+
+  function formatMMSS(totalSec) {
+    const s = Math.max(0, Math.floor(totalSec));
+    const m = Math.floor(s / 60);
+    const r = s % 60;
+    return String(m).padStart(2, '0') + ':' + String(r).padStart(2, '0');
+  }
+
+  function formatSecJa(totalSec) {
+    const s = Math.max(0, Math.round(totalSec));
+    if (s < 60) return s + '秒';
+    const m = Math.floor(s / 60);
+    const r = s % 60;
+    return m + '分' + String(r).padStart(2, '0') + '秒';
+  }
+
+  function formatDateJa(iso) {
+    const d = new Date(iso);
+    if (isNaN(d.getTime())) return iso || '-';
+    const y = d.getFullYear();
+    const mo = String(d.getMonth() + 1).padStart(2, '0');
+    const da = String(d.getDate()).padStart(2, '0');
+    const hh = String(d.getHours()).padStart(2, '0');
+    const mm = String(d.getMinutes()).padStart(2, '0');
+    return `${y}/${mo}/${da} ${hh}:${mm}`;
+  }
+
+  function shuffle(arr) {
+    const a = arr.slice();
+    for (let i = a.length - 1; i > 0; i--) {
+      const j = Math.floor(Math.random() * (i + 1));
+      [a[i], a[j]] = [a[j], a[i]];
+    }
+    return a;
+  }
+
+  let toastTimer = null;
+  function showToast(msg, type) {
+    const el = document.getElementById('app-toast');
+    el.textContent = msg;
+    el.className = 'toast show' + (type ? ' ' + type : '');
+    if (toastTimer) clearTimeout(toastTimer);
+    toastTimer = setTimeout(() => {
+      el.className = 'toast';
+    }, 3200);
+  }
+
+  let modalConfirmHandler = null;
+  function openModal(title, body, confirmText, isDanger, onConfirm) {
+    const backdrop = document.getElementById('app-modal');
+    document.getElementById('modal-title').textContent = title;
+    document.getElementById('modal-body').textContent = body;
+    const cBtn = document.getElementById('modal-confirm-btn');
+    cBtn.textContent = confirmText || '実行する';
+    cBtn.className = 'btn btn-sm ' + (isDanger ? 'btn-danger-solid' : 'btn-primary');
+    modalConfirmHandler = onConfirm;
+    backdrop.classList.add('open');
+  }
+
+  function closeModal() {
+    document.getElementById('app-modal').classList.remove('open');
+    modalConfirmHandler = null;
+  }
+
+  function renderDataTableHtml(tableObj) {
+    if (!tableObj || !Array.isArray(tableObj.headers) || !Array.isArray(tableObj.rows)) return '';
+    let html = '<div class="data-table-wrap"><table class="data-table">';
+    if (tableObj.caption) {
+      html += '<caption>' + escapeHtml(tableObj.caption) + '</caption>';
+    }
+    html += '<thead><tr>' + tableObj.headers.map(h => '<th>' + escapeHtml(h) + '</th>').join('') + '</tr></thead>';
+    html += '<tbody>' + tableObj.rows.map(row =>
+      '<tr>' + row.map(cell => '<td>' + escapeHtml(cell) + '</td>').join('') + '</tr>'
+    ).join('') + '</tbody></table></div>';
+    return html;
+  }
+
+  /* =========================================================
+     4. QUESTION HISTORY ANALYSIS (Weakness & Priorities)
+     ========================================================= */
+  function getQuestionPerformanceMap() {
+    // Map questionId -> { seenCount, lastCorrect, everWrong, everOver80 }
+    const map = {};
+    // Traverse history chronologically (oldest -> newest)
+    const chrono = state.history.slice().sort((a, b) => new Date(a.date) - new Date(b.date));
+    chrono.forEach(rec => {
+      (rec.items || []).forEach(it => {
+        if (!map[it.id]) {
+          map[it.id] = { seenCount: 0, lastCorrect: null, everWrong: false, everOver80: false, lastOver80: false };
+        }
+        const m = map[it.id];
+        m.seenCount += 1;
+        m.lastCorrect = !!it.isCorrect;
+        m.lastOver80 = (it.timeSec || 0) > OVER_TIME_THRESHOLD;
+        if (!it.isCorrect) m.everWrong = true;
+        if ((it.timeSec || 0) > OVER_TIME_THRESHOLD) m.everOver80 = true;
+      });
+    });
+    return map;
+  }
+
+  function getWeakQuestions() {
+    const perf = getQuestionPerformanceMap();
+    return getAllQuestions().filter(q => {
+      const p = perf[q.id];
+      return p && (p.everWrong || p.everOver80);
+    });
+  }
+
+  function selectMiniExamQuestions() {
+    const all = getAllQuestions();
+    const perf = getQuestionPerformanceMap();
+    const targetCount = Math.min(10, all.length);
+
+    // Score each question: unseen (+3), last wrong (+3.5), last >80s (+1.5), plus random jitter
+    const scored = all.map(q => {
+      const p = perf[q.id];
+      let weight = Math.random() * 2.2;
+      if (!p) weight += 3.0;
+      else {
+        if (p.lastCorrect === false) weight += 3.5;
+        if (p.lastOver80) weight += 1.5;
+      }
+      return { q, weight };
+    });
+
+    // Balance across categories: pick top 1 from each category first (up to targetCount), then fill remaining
+    const byCat = {};
+    scored.forEach(item => {
+      if (!byCat[item.q.category]) byCat[item.q.category] = [];
+      byCat[item.q.category].push(item);
+    });
+    Object.keys(byCat).forEach(cat => byCat[cat].sort((a, b) => b.weight - a.weight));
+
+    const picked = [];
+    const pickedIds = new Set();
+    const cats = shuffle(Object.keys(byCat));
+
+    for (const cat of cats) {
+      if (picked.length >= targetCount) break;
+      if (byCat[cat].length > 0) {
+        const top = byCat[cat].shift();
+        picked.push(top.q);
+        pickedIds.add(top.q.id);
+      }
+    }
+    const leftovers = scored.filter(s => !pickedIds.has(s.q.id)).sort((a, b) => b.weight - a.weight);
+    for (const item of leftovers) {
+      if (picked.length >= targetCount) break;
+      picked.push(item.q);
+    }
+    return shuffle(picked);
+  }
+
+  /* =========================================================
+     5. VIEW SWITCHING & START SCREEN
+     ========================================================= */
+  function switchTab(tabName) {
+    if (state.exam && tabName !== 'exam') {
+      openModal(
+        '演習を中断しますか？',
+        '現在進行中のテストは保存されずに終了します。よろしいですか？',
+        '中断して移動する',
+        true,
+        () => {
+          stopExamTimer();
+          state.exam = null;
+          actuallyShowView(tabName);
+        }
+      );
+      return;
+    }
+    actuallyShowView(tabName);
+  }
+
+  function actuallyShowView(viewName) {
+    state.activeTab = viewName;
+    document.querySelectorAll('.view').forEach(v => v.classList.remove('active'));
+    const target = document.getElementById('view-' + viewName);
+    if (target) target.classList.add('active');
+
+    document.querySelectorAll('.nav-btn').forEach(b => {
+      b.classList.toggle('active', b.dataset.tab === viewName);
+    });
+
+    if (viewName === 'start') renderStartView();
+    if (viewName === 'dashboard') renderDashboardView();
+    if (viewName === 'data') renderDataView();
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  }
+
+  function renderStartView() {
+    const all = getAllQuestions();
+    const stdCount = all.filter(q => q.difficulty === '標準').length;
+    const advCount = all.filter(q => q.difficulty === '応用').length;
+    const weakList = getWeakQuestions();
+    const totalAttempts = state.history.length;
+
+    let totalAnswered = 0;
+    let totalCorrect = 0;
+    let totalTime = 0;
+    state.history.forEach(h => {
+      totalAnswered += h.totalCount || 0;
+      totalCorrect += h.correctCount || 0;
+      totalTime += h.totalTimeSec || 0;
+    });
+    const acc = totalAnswered > 0 ? Math.round((totalCorrect / totalAnswered) * 100) : null;
+    const avgSec = totalAnswered > 0 ? Math.round(totalTime / totalAnswered) : null;
+
+    document.getElementById('bank-summary-badge').textContent =
+      `収録問題数: ${all.length}問（標準${stdCount} / 応用${advCount}）`;
+    document.getElementById('full-mode-badge').textContent = `${Math.min(30, all.length)}問 / 40分`;
+    document.getElementById('weak-mode-badge').textContent = `対象 ${weakList.length}問`;
+
+    document.getElementById('start-kpi-grid').innerHTML = `
+      <div class="kpi-card">
+        <div class="kpi-label">累計受験回数</div>
+        <div class="kpi-value">${totalAttempts}<span style="font-size:14px; font-weight:600; margin-left:2px;">回</span></div>
+        <div class="kpi-sub">延べ ${totalAnswered} 問解答</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-label">通算正答率</div>
+        <div class="kpi-value ${acc !== null && acc < 70 ? 'is-ng' : (acc !== null ? 'is-ok' : '')}">${acc !== null ? acc + '%' : '--'}</div>
+        <div class="kpi-sub">目標ライン：70%以上</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-label">1問平均時間</div>
+        <div class="kpi-value ${avgSec !== null && avgSec > OVER_TIME_THRESHOLD ? 'is-warn' : ''}">${avgSec !== null ? avgSec + '秒' : '--'}</div>
+        <div class="kpi-sub">本番目安：80秒以内</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-label">要復習問題（不正解/80秒超）</div>
+        <div class="kpi-value ${weakList.length > 0 ? 'is-warn' : 'is-ok'}">${weakList.length}<span style="font-size:14px; font-weight:600; margin-left:2px;">問</span></div>
+        <div class="kpi-sub">弱点克服モードの対象</div>
+      </div>
+    `;
+
+    // Populate category dropdown
+    const catSelect = document.getElementById('category-select');
+    const prevVal = catSelect.value;
+    const cats = getCategories();
+    catSelect.innerHTML = cats.map(c => {
+      const cnt = all.filter(q => q.category === c).length;
+      return `<option value="${escapeHtml(c)}">${escapeHtml(c)}（${cnt}問）</option>`;
+    }).join('');
+    if (cats.includes(prevVal)) catSelect.value = prevVal;
+
+    updateModeConfigUI();
+  }
+
+  function updateModeConfigUI() {
+    document.querySelectorAll('.mode-card').forEach(card => {
+      card.classList.toggle('selected', card.dataset.mode === state.selectedMode);
+    });
+    const catWrap = document.getElementById('category-select-wrap');
+    catWrap.style.display = state.selectedMode === 'category' ? 'flex' : 'none';
+
+    const timeInput = document.getElementById('time-limit-input');
+    const weakCount = getWeakQuestions().length;
+    if (state.selectedMode === 'mini') {
+      timeInput.value = 12;
+    } else if (state.selectedMode === 'full') {
+      timeInput.value = 40;
+    } else if (state.selectedMode === 'weak') {
+      timeInput.value = Math.max(5, Math.ceil(weakCount * 1.5));
+    } else if (state.selectedMode === 'category') {
+      const selectedCat = document.getElementById('category-select').value;
+      const cnt = getAllQuestions().filter(q => q.category === selectedCat).length;
+      timeInput.value = Math.max(5, Math.ceil(cnt * 1.5));
+    }
+  }
+
+  /* =========================================================
+     6. EXAM ENGINE (Cumulative Per-Question Timer & Nav)
+     ========================================================= */
+  function startExamWithQuestions(modeLabel, questions, limitMinutes, noLimit, showQTimer) {
+    if (!questions || questions.length === 0) {
+      showToast('出題できる問題がありません。', 'error');
+      return;
+    }
+    stopExamTimer();
+    const now = Date.now();
+    state.exam = {
+      modeLabel,
+      questions,
+      answers: new Array(questions.length).fill(null),
+      flags: new Array(questions.length).fill(false),
+      questionTimesMs: new Array(questions.length).fill(0),
+      currentIndex: 0,
+      startedAt: now,
+      questionEnteredAt: now,
+      limitSec: noLimit ? null : Math.max(60, Math.round(limitMinutes * 60)),
+      elapsedTotalSec: 0,
+      showQTimer: !!showQTimer
+    };
+
+    document.getElementById('exam-mode-label').textContent = modeLabel;
+    updateQTimerVisibility();
+    actuallyShowView('exam');
+    renderExamQuestion();
+    renderExamNav();
+    updateExamTimersDisplay();
+
+    timerIntervalId = setInterval(() => {
+      if (!state.exam) return;
+      const tNow = Date.now();
+      state.exam.elapsedTotalSec = Math.floor((tNow - state.exam.startedAt) / 1000);
+      updateExamTimersDisplay();
+
+      if (state.exam.limitSec !== null && state.exam.elapsedTotalSec >= state.exam.limitSec) {
+        commitCurrentQuestionTime();
+        finishExam(true);
+      }
+    }, 250);
+  }
+
+  function startSelectedMode() {
+    const all = getAllQuestions();
+    const noLimit = document.getElementById('no-limit-check').checked;
+    const limitMinutes = Math.max(1, parseInt(document.getElementById('time-limit-input').value, 10) || 12);
+    const showQTimer = document.getElementById('show-qtimer-init').checked;
+
+    if (state.selectedMode === 'mini') {
+      startExamWithQuestions('ミニ模試', selectMiniExamQuestions(), limitMinutes, noLimit, showQTimer);
+    } else if (state.selectedMode === 'full') {
+      const qs = shuffle(all).slice(0, Math.min(30, all.length));
+      startExamWithQuestions('本番フル模試', qs, limitMinutes, noLimit, showQTimer);
+    } else if (state.selectedMode === 'weak') {
+      const weak = shuffle(getWeakQuestions());
+      if (weak.length === 0) {
+        showToast('現在、過去に不正解または80秒超過した問題はありません。まず模試を受験してください。', 'error');
+        return;
+      }
+      startExamWithQuestions('弱点克服モード', weak, limitMinutes, noLimit, showQTimer);
+    } else if (state.selectedMode === 'category') {
+      const cat = document.getElementById('category-select').value;
+      const qs = shuffle(all.filter(q => q.category === cat));
+      startExamWithQuestions('単元別特訓：' + cat, qs, limitMinutes, noLimit, showQTimer);
+    }
+  }
+
+  function stopExamTimer() {
+    if (timerIntervalId) {
+      clearInterval(timerIntervalId);
+      timerIntervalId = null;
+    }
+  }
+
+  function commitCurrentQuestionTime() {
+    if (!state.exam) return;
+    const now = Date.now();
+    const delta = Math.max(0, now - state.exam.questionEnteredAt);
+    state.exam.questionTimesMs[state.exam.currentIndex] += delta;
+    state.exam.questionEnteredAt = now;
+  }
+
+  function getCurrentQuestionCumulativeSec() {
+    if (!state.exam) return 0;
+    const now = Date.now();
+    const ms = state.exam.questionTimesMs[state.exam.currentIndex] + Math.max(0, now - state.exam.questionEnteredAt);
+    return Math.floor(ms / 1000);
+  }
+
+  function updateExamTimersDisplay() {
+    if (!state.exam) return;
+    const overallEl = document.getElementById('overall-timer-pill');
+    if (state.exam.limitSec === null) {
+      overallEl.textContent = '経過 ' + formatMMSS(state.exam.elapsedTotalSec);
+      overallEl.classList.remove('danger');
+    } else {
+      const rem = Math.max(0, state.exam.limitSec - state.exam.elapsedTotalSec);
+      overallEl.textContent = '残り ' + formatMMSS(rem);
+      overallEl.classList.toggle('danger', rem <= 180);
+    }
+
+    const qSec = getCurrentQuestionCumulativeSec();
+    const qPill = document.getElementById('question-timer-pill');
+    qPill.textContent = 'この問題 ' + formatMMSS(qSec);
+    qPill.classList.toggle('over80', qSec > OVER_TIME_THRESHOLD);
+  }
+
+  function updateQTimerVisibility() {
+    if (!state.exam) return;
+    const pill = document.getElementById('question-timer-pill');
+    const btn = document.getElementById('toggle-qtimer-btn');
+    pill.style.display = state.exam.showQTimer ? 'inline-flex' : 'none';
+    btn.textContent = state.exam.showQTimer ? '経過時間を隠す' : '経過時間を表示';
+  }
+
+  function goToQuestion(idx) {
+    if (!state.exam) return;
+    if (idx < 0 || idx >= state.exam.questions.length) return;
+    commitCurrentQuestionTime();
+    state.exam.currentIndex = idx;
+    state.exam.questionEnteredAt = Date.now();
+    renderExamQuestion();
+    renderExamNav();
+    updateExamTimersDisplay();
+  }
+
+  function renderExamQuestion() {
+    const ex = state.exam;
+    if (!ex) return;
+    const idx = ex.currentIndex;
+    const q = ex.questions[idx];
+    const total = ex.questions.length;
+
+    document.getElementById('exam-progress-text').textContent = `第 ${idx + 1} 問 / 全 ${total} 問`;
+    document.getElementById('q-number-heading').textContent = `問 ${idx + 1}`;
+    document.getElementById('q-category-badge').textContent = q.category;
+    const diffBadge = document.getElementById('q-diff-badge');
+    diffBadge.textContent = q.difficulty;
+    diffBadge.className = 'badge ' + (q.difficulty === '応用' ? 'badge-adv' : 'badge-std');
+
+    const flagBtn = document.getElementById('flag-toggle-btn');
+    if (ex.flags[idx]) {
+      flagBtn.textContent = '★ あとで見直す（設定中）';
+      flagBtn.className = 'btn btn-warn btn-sm';
+    } else {
+      flagBtn.textContent = '☆ あとで見直す（フラグ）';
+      flagBtn.className = 'btn btn-secondary btn-sm';
+    }
+
+    document.getElementById('q-text').textContent = q.question;
+    document.getElementById('q-table-container').innerHTML = renderDataTableHtml(q.table);
+
+    const choicesEl = document.getElementById('q-choices');
+    choicesEl.innerHTML = q.choices.map((ch, cIdx) => {
+      const selected = ex.answers[idx] === cIdx ? ' selected' : '';
+      return `
+        <button type="button" class="choice-item${selected}" data-choice="${cIdx}">
+          <span class="choice-key">${CHOICE_LABELS[cIdx]}</span>
+          <span>${escapeHtml(ch)}</span>
+        </button>
+      `;
+    }).join('');
+
+    document.getElementById('prev-q-btn').disabled = idx === 0;
+    const nextBtn = document.getElementById('next-q-btn');
+    nextBtn.textContent = idx === total - 1 ? '採点へ進む →' : '次の問題 →';
+  }
+
+  function renderExamNav() {
+    const ex = state.exam;
+    if (!ex) return;
+    const answeredCount = ex.answers.filter(a => a !== null).length;
+    document.getElementById('nav-answered-count').textContent = `回答 ${answeredCount}/${ex.questions.length}`;
+
+    const grid = document.getElementById('exam-nav-grid');
+    grid.innerHTML = ex.questions.map((_, i) => {
+      const classes = ['nav-cell'];
+      if (ex.answers[i] !== null) classes.push('answered');
+      if (ex.flags[i]) classes.push('flagged');
+      if (i === ex.currentIndex) classes.push('current');
+      return `<button type="button" class="${classes.join(' ')}" data-qidx="${i}">${i + 1}</button>`;
+    }).join('');
+  }
+
+  function requestFinishExam() {
+    if (!state.exam) return;
+    const unanswered = state.exam.answers.filter(a => a === null).length;
+    const flagged = state.exam.flags.filter(Boolean).length;
+    let body = '現在の解答内容で一括採点し、成績を保存します。';
+    if (unanswered > 0) body += `\n\n※ 未回答の問題が ${unanswered} 問あります。`;
+    if (flagged > 0) body += `\n※ フラグ（あとで見直す）付きの問題が ${flagged} 問あります。`;
+    openModal('テストを採点しますか？', body, '採点する', false, () => {
+      finishExam(false);
+    });
+  }
+
+  function finishExam(byTimeout) {
+    if (!state.exam) return;
+    commitCurrentQuestionTime();
+    stopExamTimer();
+
+    const ex = state.exam;
+    const items = ex.questions.map((q, i) => {
+      const userAns = ex.answers[i];
+      const timeSec = Math.round(ex.questionTimesMs[i] / 1000);
+      const isCorrect = userAns === q.answer;
+      return {
+        id: q.id,
+        category: q.category,
+        difficulty: q.difficulty,
+        question: q.question,
+        table: q.table || null,
+        choices: q.choices,
+        answer: q.answer,
+        explanation: q.explanation,
+        pitfall: q.pitfall,
+        userAnswer: userAns,
+        isCorrect,
+        timeSec,
+        flagged: !!ex.flags[i]
+      };
+    });
+
+    const correctCount = items.filter(it => it.isCorrect).length;
+    const totalCount = items.length;
+    const accuracy = totalCount > 0 ? Math.round((correctCount / totalCount) * 100) : 0;
+    const totalTimeSec = items.reduce((s, it) => s + it.timeSec, 0);
+    const avgTimeSec = totalCount > 0 ? Math.round(totalTimeSec / totalCount) : 0;
+
+    const record = {
+      recordId: 'rec-' + Date.now() + '-' + Math.random().toString(36).slice(2, 6),
+      date: new Date().toISOString(),
+      mode: ex.modeLabel,
+      correctCount,
+      totalCount,
+      accuracy,
+      totalTimeSec,
+      avgTimeSec,
+      timedOut: !!byTimeout,
+      items
+    };
+
+    state.history.unshift(record);
+    safeSetStorage(STORAGE_KEYS.HISTORY, state.history);
+    state.exam = null;
+
+    if (byTimeout) {
+      showToast('制限時間が終了したため自動採点しました。', 'warn');
+    } else {
+      showToast('採点が完了し、履歴に保存しました。', 'ok');
+    }
+
+    openResultView(record);
+  }
+
+  /* =========================================================
+     7. RESULT / HISTORY DETAIL VIEW
+     ========================================================= */
+  function openResultView(record) {
+    state.viewingRecord = record;
+    state.resultFilter = 'all';
+    actuallyShowView('result');
+    renderResultView();
+  }
+
+  function renderResultView() {
+    const rec = state.viewingRecord;
+    if (!rec) return;
+
+    document.getElementById('result-heading').textContent = `採点結果：${rec.mode}`;
+    document.getElementById('result-sub').textContent =
+      `受験日時：${formatDateJa(rec.date)}` + (rec.timedOut ? '（時間切れ自動採点）' : '');
+
+    const over80Count = rec.items.filter(it => it.timeSec > OVER_TIME_THRESHOLD).length;
+    const wrongCount = rec.items.filter(it => !it.isCorrect).length;
+    const flaggedCount = rec.items.filter(it => it.flagged).length;
+
+    const weakItemsInRec = rec.items.filter(it => !it.isCorrect || it.timeSec > OVER_TIME_THRESHOLD);
+    const retryBtn = document.getElementById('retry-weak-from-result-btn');
+    retryBtn.style.display = weakItemsInRec.length > 0 ? 'inline-flex' : 'none';
+
+    document.getElementById('result-kpi-grid').innerHTML = `
+      <div class="kpi-card">
+        <div class="kpi-label">正答数 / 問題数</div>
+        <div class="kpi-value">${rec.correctCount} <span style="font-size:15px; color:var(--text-muted);">/ ${rec.totalCount}問</span></div>
+        <div class="kpi-sub">不正解・未回答：${wrongCount}問</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-label">正答率</div>
+        <div class="kpi-value ${rec.accuracy < 70 ? 'is-ng' : 'is-ok'}">${rec.accuracy}%</div>
+        <div class="kpi-sub">${rec.accuracy >= 70 ? '目標ライン（70%）達成' : '目標ライン（70%）未満'}</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-label">合計所要時間</div>
+        <div class="kpi-value">${formatSecJa(rec.totalTimeSec)}</div>
+        <div class="kpi-sub">1問平均：${rec.avgTimeSec}秒</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-label">80秒超過問題</div>
+        <div class="kpi-value ${over80Count > 0 ? 'is-warn' : 'is-ok'}">${over80Count}<span style="font-size:14px; font-weight:600; margin-left:2px;">問</span></div>
+        <div class="kpi-sub">1問あたり目安80秒</div>
+      </div>
+    `;
+
+    const filters = [
+      { key: 'all', label: `すべて (${rec.items.length})` },
+      { key: 'wrong', label: `不正解のみ (${wrongCount})` },
+      { key: 'over80', label: `80秒超過 (${over80Count})` },
+      { key: 'flagged', label: `フラグ付き (${flaggedCount})` }
+    ];
+    document.getElementById('result-filter-bar').innerHTML = filters.map(f =>
+      `<button type="button" class="filter-chip${state.resultFilter === f.key ? ' active' : ''}" data-rfilter="${f.key}">${f.label}</button>`
+    ).join('');
+
+    const filtered = rec.items.map((it, idx) => ({ it, idx })).filter(({ it }) => {
+      if (state.resultFilter === 'wrong') return !it.isCorrect;
+      if (state.resultFilter === 'over80') return it.timeSec > OVER_TIME_THRESHOLD;
+      if (state.resultFilter === 'flagged') return it.flagged;
+      return true;
+    });
+
+    const listEl = document.getElementById('result-questions-list');
+    if (filtered.length === 0) {
+      listEl.innerHTML = '<div class="empty-state">該当する問題はありません。</div>';
+      return;
+    }
+
+    listEl.innerHTML = filtered.map(({ it, idx }) => {
+      const over80 = it.timeSec > OVER_TIME_THRESHOLD;
+      const statusBadge = it.isCorrect
+        ? '<span class="badge badge-ok">正解</span>'
+        : (it.userAnswer === null ? '<span class="badge badge-ng">未回答</span>' : '<span class="badge badge-ng">不正解</span>');
+      const timeBadge = over80
+        ? `<span class="badge badge-warn">所要 ${it.timeSec}秒（80秒超）</span>`
+        : `<span class="badge badge-std">所要 ${it.timeSec}秒</span>`;
+      const flagBadge = it.flagged ? '<span class="badge badge-warn">★ フラグ</span>' : '';
+
+      const choicesHtml = it.choices.map((ch, cIdx) => {
+        let cls = 'r-choice';
+        let tag = '';
+        if (cIdx === it.answer) {
+          cls += ' correct-ans';
+          tag = ' [正解]';
+        } else if (cIdx === it.userAnswer && !it.isCorrect) {
+          cls += ' wrong-ans';
+          tag = ' [あなたの解答]';
+        }
+        return `<div class="${cls}"><strong>${CHOICE_LABELS[cIdx]}.</strong> ${escapeHtml(ch)}${tag}</div>`;
+      }).join('');
+
+      return `
+        <article class="review-card ${it.isCorrect ? 'is-correct' : 'is-wrong'}">
+          <div style="display:flex; align-items:center; justify-content:space-between; gap:8px; flex-wrap:wrap; margin-bottom:10px;">
+            <div style="display:flex; align-items:center; gap:6px; flex-wrap:wrap;">
+              <strong style="color:var(--navy); font-size:15px;">問 ${idx + 1}</strong>
+              ${statusBadge}
+              <span class="badge badge-navy">${escapeHtml(it.category)}</span>
+              <span class="badge ${it.difficulty === '応用' ? 'badge-adv' : 'badge-std'}">${escapeHtml(it.difficulty)}</span>
+              ${flagBadge}
+            </div>
+            <div>${timeBadge}</div>
+          </div>
+          <div style="white-space:pre-line; font-size:14.5px; margin-bottom:10px;">${escapeHtml(it.question)}</div>
+          ${renderDataTableHtml(it.table)}
+          <div class="review-choices">${choicesHtml}</div>
+          <div class="explain-box">
+            <span class="explain-label">【解説・途中式】</span>${escapeHtml(it.explanation)}
+          </div>
+          <div class="pitfall-box">
+            <strong>ミスしやすいポイント：</strong>${escapeHtml(it.pitfall)}
+          </div>
+        </article>
+      `;
+    }).join('');
+  }
+
+  /* =========================================================
+     8. DASHBOARD VIEW (SVG Trend Chart, SVG Radar, Tables)
+     ========================================================= */
+  function renderDashboardView() {
+    const history = state.history;
+    let totalQ = 0, totalCorrect = 0, totalTime = 0;
+    const catMap = {};
+    getCategories().forEach(c => {
+      catMap[c] = { category: c, total: 0, correct: 0, timeSec: 0 };
+    });
+
+    history.forEach(h => {
+      totalQ += h.totalCount || 0;
+      totalCorrect += h.correctCount || 0;
+      totalTime += h.totalTimeSec || 0;
+      (h.items || []).forEach(it => {
+        if (!catMap[it.category]) {
+          catMap[it.category] = { category: it.category, total: 0, correct: 0, timeSec: 0 };
+        }
+        catMap[it.category].total += 1;
+        if (it.isCorrect) catMap[it.category].correct += 1;
+        catMap[it.category].timeSec += (it.timeSec || 0);
+      });
+    });
+
+    const catStats = Object.values(catMap).map(c => ({
+      category: c.category,
+      total: c.total,
+      correct: c.correct,
+      accuracy: c.total > 0 ? Math.round((c.correct / c.total) * 100) : null,
+      avgSec: c.total > 0 ? Math.round(c.timeSec / c.total) : null
+    }));
+
+    const weakCatCount = catStats.filter(c =>
+      c.total > 0 && (c.accuracy < 70 || c.avgSec > OVER_TIME_THRESHOLD)
+    ).length;
+
+    const overallAcc = totalQ > 0 ? Math.round((totalCorrect / totalQ) * 100) : null;
+    const overallAvgSec = totalQ > 0 ? Math.round(totalTime / totalQ) : null;
+
+    document.getElementById('dash-kpi-grid').innerHTML = `
+      <div class="kpi-card">
+        <div class="kpi-label">累計演習数</div>
+        <div class="kpi-value">${totalQ}<span style="font-size:14px; font-weight:600; margin-left:2px;">問</span></div>
+        <div class="kpi-sub">受験回数：${history.length}回</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-label">通算正答率</div>
+        <div class="kpi-value ${overallAcc !== null && overallAcc < 70 ? 'is-ng' : (overallAcc !== null ? 'is-ok' : '')}">${overallAcc !== null ? overallAcc + '%' : '--'}</div>
+        <div class="kpi-sub">正答 ${totalCorrect} / ${totalQ} 問</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-label">平均解答時間</div>
+        <div class="kpi-value ${overallAvgSec !== null && overallAvgSec > OVER_TIME_THRESHOLD ? 'is-warn' : ''}">${overallAvgSec !== null ? overallAvgSec + '秒' : '--'}</div>
+        <div class="kpi-sub">目安：1問80秒以内</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-label">要強化単元</div>
+        <div class="kpi-value ${weakCatCount > 0 ? 'is-ng' : 'is-ok'}">${weakCatCount}<span style="font-size:14px; font-weight:600; margin-left:2px;">単元</span></div>
+        <div class="kpi-sub">70%未満 または 80秒超</div>
+      </div>
+    `;
+
+    renderTrendChartSVG(history);
+    renderRadarChartSVG(catStats);
+    renderCategoryStatsTable(catStats);
+    renderHistoryListTable(history);
+  }
+
+  function renderTrendChartSVG(history) {
+    const box = document.getElementById('trend-chart-box');
+    if (history.length === 0) {
+      box.innerHTML = '<div class="empty-state">まだ受験履歴がありません。演習を完了すると推移グラフが表示されます。</div>';
+      return;
+    }
+
+    // Show up to latest 12 runs in chronological order
+    const runs = history.slice(0, 12).reverse();
+    const W = 520, H = 250;
+    const padL = 42, padR = 46, padT = 22, padB = 38;
+    const plotW = W - padL - padR;
+    const plotH = H - padT - padB;
+
+    const maxSec = Math.max(120, Math.ceil(Math.max(...runs.map(r => r.avgTimeSec || 0)) / 20) * 20);
+    const xAt = i => runs.length === 1 ? padL + plotW / 2 : padL + (plotW * i) / (runs.length - 1);
+    const yAcc = pct => padT + plotH * (1 - pct / 100);
+    const ySec = sec => padT + plotH * (1 - Math.min(sec, maxSec) / maxSec);
+
+    let svg = `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="正答率と平均解答時間の推移グラフ">`;
+
+    // Horizontal gridlines (0, 25, 50, 75, 100%)
+    [0, 25, 50, 75, 100].forEach(pct => {
+      const y = yAcc(pct);
+      svg += `<line x1="${padL}" y1="${y}" x2="${W - padR}" y2="${y}" stroke="#e2e8f0" stroke-width="1"/>`;
+      svg += `<text x="${padL - 6}" y="${y + 4}" text-anchor="end" font-size="10.5" fill="#64748b">${pct}%</text>`;
+    });
+
+    // Right axis ticks (seconds)
+    [0, Math.round(maxSec / 2), maxSec].forEach(sec => {
+      const y = ySec(sec);
+      svg += `<text x="${W - padR + 6}" y="${y + 4}" text-anchor="start" font-size="10.5" fill="#b45309">${sec}s</text>`;
+    });
+
+    // Reference lines: 70% accuracy & 80s time
+    const y70 = yAcc(70);
+    svg += `<line x1="${padL}" y1="${y70}" x2="${W - padR}" y2="${y70}" stroke="#1b365d" stroke-width="1" stroke-dasharray="4 3" opacity="0.55"/>`;
+    const y80 = ySec(80);
+    svg += `<line x1="${padL}" y1="${y80}" x2="${W - padR}" y2="${y80}" stroke="#d97706" stroke-width="1" stroke-dasharray="4 3" opacity="0.65"/>`;
+
+    // Lines
+    if (runs.length > 1) {
+      const accPts = runs.map((r, i) => `${xAt(i).toFixed(1)},${yAcc(r.accuracy).toFixed(1)}`).join(' ');
+      const secPts = runs.map((r, i) => `${xAt(i).toFixed(1)},${ySec(r.avgTimeSec).toFixed(1)}`).join(' ');
+      svg += `<polyline fill="none" stroke="#1b365d" stroke-width="2.5" points="${accPts}"/>`;
+      svg += `<polyline fill="none" stroke="#d97706" stroke-width="2.2" points="${secPts}"/>`;
+    }
+
+    // Points & labels
+    runs.forEach((r, i) => {
+      const x = xAt(i);
+      const ya = yAcc(r.accuracy);
+      const ys = ySec(r.avgTimeSec);
+      const d = new Date(r.date);
+      const lbl = `${d.getMonth() + 1}/${d.getDate()}`;
+
+      svg += `<circle cx="${x}" cy="${ya}" r="4.5" fill="#1b365d" stroke="#fff" stroke-width="1.5"><title>${escapeHtml(r.mode)}: 正答率 ${r.accuracy}%</title></circle>`;
+      svg += `<text x="${x}" y="${ya - 8}" text-anchor="middle" font-size="10" font-weight="700" fill="#1b365d">${r.accuracy}%</text>`;
+
+      svg += `<circle cx="${x}" cy="${ys}" r="4" fill="#d97706" stroke="#fff" stroke-width="1.5"><title>${escapeHtml(r.mode)}: 平均 ${r.avgTimeSec}秒</title></circle>`;
+      svg += `<text x="${x}" y="${ys + 14}" text-anchor="middle" font-size="9.5" font-weight="600" fill="#b45309">${r.avgTimeSec}s</text>`;
+
+      svg += `<text x="${x}" y="${H - 12}" text-anchor="middle" font-size="10" fill="#64748b">${lbl}</text>`;
+    });
+
+    svg += '</svg>';
+    box.innerHTML = svg;
+  }
+
+  function renderRadarChartSVG(catStats) {
+    const box = document.getElementById('radar-chart-box');
+    const n = catStats.length;
+    if (n < 3) {
+      box.innerHTML = '<div class="empty-state">3単元以上のデータが必要です。</div>';
+      return;
+    }
+
+    const W = 380, H = 260;
+    const cx = W / 2, cy = H / 2 + 4;
+    const R = 84;
+    const angleFor = i => -Math.PI / 2 + (2 * Math.PI * i) / n;
+
+    let svg = `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="単元別正答率レーダーチャート">`;
+
+    // Concentric polygons (25, 50, 75, 100%)
+    [0.25, 0.5, 0.75, 1.0].forEach(ratio => {
+      const pts = catStats.map((_, i) => {
+        const a = angleFor(i);
+        return `${(cx + R * ratio * Math.cos(a)).toFixed(1)},${(cy + R * ratio * Math.sin(a)).toFixed(1)}`;
+      }).join(' ');
+      svg += `<polygon points="${pts}" fill="none" stroke="#dbe3ee" stroke-width="1"/>`;
+    });
+
+    // 70% target dashed polygon
+    const pts70 = catStats.map((_, i) => {
+      const a = angleFor(i);
+      return `${(cx + R * 0.7 * Math.cos(a)).toFixed(1)},${(cy + R * 0.7 * Math.sin(a)).toFixed(1)}`;
+    }).join(' ');
+    svg += `<polygon points="${pts70}" fill="none" stroke="#be123c" stroke-width="1.2" stroke-dasharray="4 3" opacity="0.6"/>`;
+
+    // Spokes & Labels
+    catStats.forEach((c, i) => {
+      const a = angleFor(i);
+      const x2 = cx + R * Math.cos(a);
+      const y2 = cy + R * Math.sin(a);
+      svg += `<line x1="${cx}" y1="${cy}" x2="${x2.toFixed(1)}" y2="${y2.toFixed(1)}" stroke="#dbe3ee" stroke-width="1"/>`;
+
+      const lx = cx + (R + 22) * Math.cos(a);
+      const ly = cy + (R + 18) * Math.sin(a);
+      const anchor = Math.abs(Math.cos(a)) < 0.25 ? 'middle' : (Math.cos(a) > 0 ? 'start' : 'end');
+      const shortName = c.category.replace('／料金の割引', '').replace('の読み取り', '読取');
+      const isWeak = c.total > 0 && (c.accuracy < 70 || c.avgSec > OVER_TIME_THRESHOLD);
+      svg += `<text x="${lx.toFixed(1)}" y="${(ly + 3).toFixed(1)}" text-anchor="${anchor}" font-size="10.5" font-weight="700" fill="${isWeak ? '#be123c' : '#1b365d'}">${escapeHtml(shortName)}</text>`;
+    });
+
+    // Data polygon
+    const hasAny = catStats.some(c => c.total > 0);
+    if (hasAny) {
+      const dataPts = catStats.map((c, i) => {
+        const val = c.accuracy !== null ? c.accuracy / 100 : 0;
+        const a = angleFor(i);
+        return `${(cx + R * val * Math.cos(a)).toFixed(1)},${(cy + R * val * Math.sin(a)).toFixed(1)}`;
+      }).join(' ');
+      svg += `<polygon points="${dataPts}" fill="rgba(27, 54, 93, 0.22)" stroke="#1b365d" stroke-width="2"/>`;
+
+      catStats.forEach((c, i) => {
+        if (c.total === 0) return;
+        const val = c.accuracy / 100;
+        const a = angleFor(i);
+        const px = cx + R * val * Math.cos(a);
+        const py = cy + R * val * Math.sin(a);
+        const dotColor = c.accuracy < 70 ? '#be123c' : '#1b365d';
+        svg += `<circle cx="${px.toFixed(1)}" cy="${py.toFixed(1)}" r="3.8" fill="${dotColor}" stroke="#fff" stroke-width="1.2"><title>${escapeHtml(c.category)}: ${c.accuracy}%</title></circle>`;
+      });
+    }
+
+    svg += '</svg>';
+    box.innerHTML = svg;
+  }
+
+  function renderCategoryStatsTable(catStats) {
+    const wrap = document.getElementById('category-stats-table');
+    let html = `<table class="std-table">
+      <thead>
+        <tr>
+          <th>単元</th>
+          <th class="num-col">解答数</th>
+          <th class="num-col">正答数</th>
+          <th class="num-col">正答率</th>
+          <th class="num-col">平均秒数</th>
+          <th>判定</th>
+        </tr>
+      </thead>
+      <tbody>`;
+
+    catStats.forEach(c => {
+      const lowAcc = c.total > 0 && c.accuracy < 70;
+      const slow = c.total > 0 && c.avgSec > OVER_TIME_THRESHOLD;
+      const rowCls = lowAcc ? 'weak-row' : (slow ? 'warn-row' : '');
+
+      let statusBadge = '<span class="badge badge-std">未演習</span>';
+      if (c.total > 0) {
+        if (lowAcc && slow) statusBadge = '<span class="badge badge-ng">最優先強化（70%未満・80秒超）</span>';
+        else if (lowAcc) statusBadge = '<span class="badge badge-ng">要強化（正答率70%未満）</span>';
+        else if (slow) statusBadge = '<span class="badge badge-warn">時間短縮（平均80秒超）</span>';
+        else statusBadge = '<span class="badge badge-ok">順調</span>';
+      }
+
+      html += `<tr class="${rowCls}">
+        <td><strong>${escapeHtml(c.category)}</strong></td>
+        <td class="num-col">${c.total}問</td>
+        <td class="num-col">${c.correct}問</td>
+        <td class="num-col" style="font-weight:700; color:${lowAcc ? 'var(--ng)' : 'inherit'};">${c.accuracy !== null ? c.accuracy + '%' : '-'}</td>
+        <td class="num-col" style="font-weight:700; color:${slow ? 'var(--warn)' : 'inherit'};">${c.avgSec !== null ? c.avgSec + '秒' : '-'}</td>
+        <td>${statusBadge}</td>
+      </tr>`;
+    });
+
+    html += '</tbody></table>';
+    wrap.innerHTML = html;
+  }
+
+  function renderHistoryListTable(history) {
+    const wrap = document.getElementById('history-list-table');
+    if (history.length === 0) {
+      wrap.innerHTML = '<div class="empty-state">受験履歴はまだありません。演習スタート画面からテストを受けてみましょう。</div>';
+      return;
+    }
+
+    let html = `<table class="std-table">
+      <thead>
+        <tr>
+          <th>受験日時</th>
+          <th>モード</th>
+          <th class="num-col">正答 / 問題数</th>
+          <th class="num-col">正答率</th>
+          <th class="num-col">合計時間</th>
+          <th class="num-col">1問平均</th>
+          <th></th>
+        </tr>
+      </thead>
+      <tbody>`;
+
+    history.forEach((h, idx) => {
+      html += `<tr class="clickable" data-hist-idx="${idx}">
+        <td>${escapeHtml(formatDateJa(h.date))}</td>
+        <td><span class="badge badge-navy">${escapeHtml(h.mode)}</span></td>
+        <td class="num-col"><strong>${h.correctCount}</strong> / ${h.totalCount}</td>
+        <td class="num-col" style="font-weight:700; color:${h.accuracy < 70 ? 'var(--ng)' : 'var(--ok)'};">${h.accuracy}%</td>
+        <td class="num-col">${formatSecJa(h.totalTimeSec)}</td>
+        <td class="num-col" style="font-weight:700; color:${h.avgTimeSec > OVER_TIME_THRESHOLD ? 'var(--warn)' : 'inherit'};">${h.avgTimeSec}秒</td>
+        <td class="num-col"><span style="color:var(--navy); font-weight:600; font-size:12.5px;">詳細 →</span></td>
+      </tr>`;
+    });
+
+    html += '</tbody></table>';
+    wrap.innerHTML = html;
+  }
+
+  /* =========================================================
+     9. DATA MANAGEMENT VIEW (JSON Import / Export)
+     ========================================================= */
+  const SAMPLE_IMPORT_JSON = [
+    {
+      category: "損益算",
+      difficulty: "標準",
+      question: "原価800円の品物に25%の利益を見込んで定価をつけた。定価はいくらか。",
+      choices: ["900円", "950円", "1,000円", "1,050円", "1,100円"],
+      answer: 2,
+      explanation: "定価 ＝ 800 × (1 ＋ 0.25) ＝ 1,000円。",
+      pitfall: "利益額（200円）を答えるのか定価（1,000円）を答えるのか問題文を確認する。"
+    },
+    {
+      category: "資料の読み取り",
+      difficulty: "応用",
+      question: "表から2025年の売上高合計に対する商品Xの構成比を求めよ。",
+      table: {
+        caption: "2025年 商品別売上（万円）",
+        headers: ["商品", "売上高"],
+        rows: [["商品X", "120"], ["商品Y", "280"], ["合計", "400"]]
+      },
+      choices: ["20%", "25%", "30%", "35%", "40%"],
+      answer: 2,
+      explanation: "120 ÷ 400 ＝ 0.3 ＝ 30%。",
+      pitfall: "合計値400ではなく商品Yの280で割らないよう注意。"
+    }
+  ];
+
+  function renderDataView() {
+    document.getElementById('data-bank-count').textContent =
+      `内蔵${BUILTIN_QUESTIONS.length}問 ＋ 追加${state.customQuestions.length}問`;
+    document.getElementById('sample-question-json').textContent =
+      JSON.stringify(SAMPLE_IMPORT_JSON, null, 2);
+    document.getElementById('clear-custom-questions-btn').disabled = state.customQuestions.length === 0;
+  }
+
+  function validateAndImportQuestions(rawText) {
+    let parsed;
+    try {
+      parsed = JSON.parse(rawText);
+    } catch (e) {
+      showToast('JSONの構文エラーです。括弧やカンマを確認してください。', 'error');
+      return;
+    }
+    if (!Array.isArray(parsed) || parsed.length === 0) {
+      showToast('問題データは1件以上のJSON配列（[...]）で指定してください。', 'error');
+      return;
+    }
+
+    const validItems = [];
+    for (let i = 0; i < parsed.length; i++) {
+      const q = parsed[i];
+      if (!q || typeof q !== 'object') {
+        showToast(`${i + 1}件目がオブジェクトではありません。`, 'error');
+        return;
+      }
+      if (!q.category || !q.question || !Array.isArray(q.choices) || q.choices.length !== 5) {
+        showToast(`${i + 1}件目：category, question, choices（5択配列）が必須です。`, 'error');
+        return;
+      }
+      if (typeof q.answer !== 'number' || q.answer < 0 || q.answer > 4) {
+        showToast(`${i + 1}件目：answer は 0〜4 の整数で指定してください。`, 'error');
+        return;
+      }
+      validItems.push({
+        id: q.id ? String(q.id) : ('custom-' + Date.now() + '-' + i + '-' + Math.random().toString(36).slice(2, 5)),
+        category: String(q.category).trim(),
+        difficulty: q.difficulty === '応用' ? '応用' : '標準',
+        question: String(q.question),
+        table: (q.table && Array.isArray(q.table.headers) && Array.isArray(q.table.rows)) ? q.table : undefined,
+        choices: q.choices.map(String),
+        answer: q.answer,
+        explanation: q.explanation ? String(q.explanation) : '解説は未登録です。',
+        pitfall: q.pitfall ? String(q.pitfall) : '計算ミス・読み違えに注意しましょう。'
+      });
+    }
+
+    state.customQuestions = state.customQuestions.concat(validItems);
+    safeSetStorage(STORAGE_KEYS.CUSTOM_QUESTIONS, state.customQuestions);
+    document.getElementById('import-questions-text').value = '';
+    renderDataView();
+    showToast(`${validItems.length}問を問題バンクに追加しました！`, 'ok');
+  }
+
+  function exportHistoryJson() {
+    const json = JSON.stringify(state.history, null, 2);
+    const blob = new Blob([json], { type: 'application/json' });
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement('a');
+    const dateStr = new Date().toISOString().slice(0, 10);
+    a.href = url;
+    a.download = `spi3g_history_${dateStr}.json`;
+    document.body.appendChild(a);
+    a.click();
+    document.body.removeChild(a);
+    setTimeout(() => URL.revokeObjectURL(url), 1000);
+    showToast('成績履歴JSONをダウンロードしました。', 'ok');
+  }
+
+  function copyTextFallback(text, successMsg) {
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(() => {
+        showToast(successMsg, 'ok');
+      }).catch(() => {
+        execCopyFallback(text, successMsg);
+      });
+    } else {
+      execCopyFallback(text, successMsg);
+    }
+  }
+
+  function execCopyFallback(text, successMsg) {
+    const ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try {
+      document.execCommand('copy');
+      showToast(successMsg, 'ok');
+    } catch (e) {
+      showToast('コピーに失敗しました。手動で選択してコピーしてください。', 'error');
+    }
+    document.body.removeChild(ta);
+  }
+
+  function importHistoryJson(rawText) {
+    let parsed;
+    try {
+      parsed = JSON.parse(rawText);
+    } catch (e) {
+      showToast('成績履歴JSONの構文エラーです。', 'error');
+      return;
+    }
+    if (!Array.isArray(parsed)) {
+      showToast('成績履歴はJSON配列である必要があります。', 'error');
+      return;
+    }
+    const valid = parsed.filter(r => r && r.date && Array.isArray(r.items));
+    if (valid.length === 0 && parsed.length > 0) {
+      showToast('有効な成績履歴レコードが見つかりませんでした。', 'error');
+      return;
+    }
+
+    const mode = document.querySelector('input[name="history-import-mode"]:checked').value;
+    if (mode === 'replace') {
+      state.history = valid;
+    } else {
+      const existingIds = new Set(state.history.map(r => r.recordId || (r.date + '_' + r.mode)));
+      const toAdd = valid.filter(r => !existingIds.has(r.recordId || (r.date + '_' + r.mode)));
+      state.history = state.history.concat(toAdd);
+    }
+    state.history.sort((a, b) => new Date(b.date) - new Date(a.date));
+    safeSetStorage(STORAGE_KEYS.HISTORY, state.history);
+    document.getElementById('import-history-text').value = '';
+    showToast(`成績履歴（${valid.length}件）を読み込みました。`, 'ok');
+  }
+
+  /* =========================================================
+     10. EVENT BINDINGS & INIT
+     ========================================================= */
+  function init() {
+    state.customQuestions = safeGetStorage(STORAGE_KEYS.CUSTOM_QUESTIONS, []);
+    state.history = safeGetStorage(STORAGE_KEYS.HISTORY, []);
+
+    // Top Nav
+    document.querySelectorAll('.nav-btn').forEach(btn => {
+      btn.addEventListener('click', () => switchTab(btn.dataset.tab));
+    });
+
+    // Mode Selection
+    document.getElementById('mode-grid').addEventListener('click', e => {
+      const card = e.target.closest('.mode-card');
+      if (!card) return;
+      state.selectedMode = card.dataset.mode;
+      updateModeConfigUI();
+    });
+
+    document.getElementById('category-select').addEventListener('change', () => {
+      if (state.selectedMode === 'category') updateModeConfigUI();
+    });
+
+    document.getElementById('no-limit-check').addEventListener('change', e => {
+      document.getElementById('time-limit-input').disabled = e.target.checked;
+    });
+
+    document.getElementById('start-exam-btn').addEventListener('click', startSelectedMode);
+
+    // Exam Interactions
+    document.getElementById('q-choices').addEventListener('click', e => {
+      const btn = e.target.closest('.choice-item');
+      if (!btn || !state.exam) return;
+      const cIdx = parseInt(btn.dataset.choice, 10);
+      state.exam.answers[state.exam.currentIndex] = cIdx;
+      renderExamQuestion();
+      renderExamNav();
+    });
+
+    document.getElementById('flag-toggle-btn').addEventListener('click', () => {
+      if (!state.exam) return;
+      const i = state.exam.currentIndex;
+      state.exam.flags[i] = !state.exam.flags[i];
+      renderExamQuestion();
+      renderExamNav();
+    });
+
+    document.getElementById('toggle-qtimer-btn').addEventListener('click', () => {
+      if (!state.exam) return;
+      state.exam.showQTimer = !state.exam.showQTimer;
+      updateQTimerVisibility();
+    });
+
+    document.getElementById('prev-q-btn').addEventListener('click', () => {
+      if (state.exam) goToQuestion(state.exam.currentIndex - 1);
+    });
+
+    document.getElementById('next-q-btn').addEventListener('click', () => {
+      if (!state.exam) return;
+      if (state.exam.currentIndex < state.exam.questions.length - 1) {
+        goToQuestion(state.exam.currentIndex + 1);
+      } else {
+        requestFinishExam();
+      }
+    });
+
+    document.getElementById('exam-nav-grid').addEventListener('click', e => {
+      const cell = e.target.closest('.nav-cell');
+      if (!cell || !state.exam) return;
+      goToQuestion(parseInt(cell.dataset.qidx, 10));
+    });
+
+    document.getElementById('finish-exam-btn').addEventListener('click', requestFinishExam);
+
+    // Keyboard shortcuts during exam (1-5 to select, Left/Right arrows to navigate)
+    document.addEventListener('keydown', e => {
+      if (state.activeTab !== 'exam' || !state.exam) return;
+      if (document.getElementById('app-modal').classList.contains('open')) return;
+      if (e.key >= '1' && e.key <= '5') {
+        const cIdx = parseInt(e.key, 10) - 1;
+        state.exam.answers[state.exam.currentIndex] = cIdx;
+        renderExamQuestion();
+        renderExamNav();
+      } else if (e.key === 'ArrowRight') {
+        if (state.exam.currentIndex < state.exam.questions.length - 1) {
+          goToQuestion(state.exam.currentIndex + 1);
+        }
+      } else if (e.key === 'ArrowLeft') {
+        if (state.exam.currentIndex > 0) {
+          goToQuestion(state.exam.currentIndex - 1);
+        }
+      }
+    });
+
+    // Result View
+    document.getElementById('result-filter-bar').addEventListener('click', e => {
+      const chip = e.target.closest('.filter-chip');
+      if (!chip) return;
+      state.resultFilter = chip.dataset.rfilter;
+      renderResultView();
+    });
+
+    document.getElementById('result-to-dash-btn').addEventListener('click', () => actuallyShowView('dashboard'));
+    document.getElementById('result-to-start-btn').addEventListener('click', () => actuallyShowView('start'));
+
+    document.getElementById('retry-weak-from-result-btn').addEventListener('click', () => {
+      if (!state.viewingRecord) return;
+      const weakQs = state.viewingRecord.items
+        .filter(it => !it.isCorrect || it.timeSec > OVER_TIME_THRESHOLD)
+        .map(it => ({
+          id: it.id,
+          category: it.category,
+          difficulty: it.difficulty,
+          question: it.question,
+          table: it.table || undefined,
+          choices: it.choices,
+          answer: it.answer,
+          explanation: it.explanation,
+          pitfall: it.pitfall
+        }));
+      startExamWithQuestions('復習（不正解・80秒超）', shuffle(weakQs), Math.max(5, Math.ceil(weakQs.length * 1.5)), false, true);
+    });
+
+    // Dashboard History Row Click & Reset
+    document.getElementById('history-list-table').addEventListener('click', e => {
+      const row = e.target.closest('tr[data-hist-idx]');
+      if (!row) return;
+      const idx = parseInt(row.dataset.histIdx, 10);
+      if (state.history[idx]) openResultView(state.history[idx]);
+    });
+
+    document.getElementById('reset-history-btn').addEventListener('click', () => {
+      if (state.history.length === 0) {
+        showToast('リセットする履歴がありません。', '');
+        return;
+      }
+      openModal(
+        '成績履歴をすべて削除しますか？',
+        `保存されている ${state.history.length} 件の受験履歴を完全に消去します。\nこの操作は取り消せません（必要に応じて先にJSONエクスポートを行ってください）。`,
+        'すべて削除する',
+        true,
+        () => {
+          state.history = [];
+          safeSetStorage(STORAGE_KEYS.HISTORY, []);
+          renderDashboardView();
+          showToast('成績履歴をリセットしました。', 'ok');
+        }
+      );
+    });
+
+    // Data Management
+    document.getElementById('import-questions-btn').addEventListener('click', () => {
+      const txt = document.getElementById('import-questions-text').value.trim();
+      if (!txt) {
+        showToast('問題JSONテキストを入力してください。', 'error');
+        return;
+      }
+      validateAndImportQuestions(txt);
+    });
+
+    document.getElementById('import-questions-file-btn').addEventListener('click', () => {
+      document.getElementById('import-questions-file').click();
+    });
+
+    document.getElementById('import-questions-file').addEventListener('change', e => {
+      const file = e.target.files[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = ev => validateAndImportQuestions(ev.target.result);
+      reader.readAsText(file, 'utf-8');
+      e.target.value = '';
+    });
+
+    document.getElementById('clear-custom-questions-btn').addEventListener('click', () => {
+      openModal(
+        '追加インポート問題を削除しますか？',
+        `追加した ${state.customQuestions.length} 問を削除し、内蔵の30問のみに戻します。`,
+        '削除する',
+        true,
+        () => {
+          state.customQuestions = [];
+          safeSetStorage(STORAGE_KEYS.CUSTOM_QUESTIONS, []);
+          renderDataView();
+          showToast('追加問題を削除しました。', 'ok');
+        }
+      );
+    });
+
+    document.getElementById('copy-sample-json-btn').addEventListener('click', () => {
+      copyTextFallback(JSON.stringify(SAMPLE_IMPORT_JSON, null, 2), 'サンプルJSONをコピーしました。');
+    });
+
+    document.getElementById('export-history-btn').addEventListener('click', exportHistoryJson);
+    document.getElementById('copy-history-btn').addEventListener('click', () => {
+      copyTextFallback(JSON.stringify(state.history, null, 2), '成績履歴JSONをコピーしました。');
+    });
+
+    document.getElementById('import-history-btn').addEventListener('click', () => {
+      const txt = document.getElementById('import-history-text').value.trim();
+      if (!txt) {
+        showToast('成績履歴JSONを入力してください。', 'error');
+        return;
+      }
+      importHistoryJson(txt);
+    });
+
+    document.getElementById('import-history-file-btn').addEventListener('click', () => {
+      document.getElementById('import-history-file').click();
+    });
+
+    document.getElementById('import-history-file').addEventListener('change', e => {
+      const file = e.target.files[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = ev => importHistoryJson(ev.target.result);
+      reader.readAsText(file, 'utf-8');
+      e.target.value = '';
+    });
+
+    // Modal Buttons
+    document.getElementById('modal-cancel-btn').addEventListener('click', closeModal);
+    document.getElementById('modal-confirm-btn').addEventListener('click', () => {
+      const fn = modalConfirmHandler;
+      closeModal();
+      if (typeof fn === 'function') fn();
+    });
+    document.getElementById('app-modal').addEventListener('click', e => {
+      if (e.target.id === 'app-modal') closeModal();
+    });
+
+    renderStartView();
+  }
+
+  document.addEventListener('DOMContentLoaded', init);
+})();
+</script>
+</body>
+</html>
